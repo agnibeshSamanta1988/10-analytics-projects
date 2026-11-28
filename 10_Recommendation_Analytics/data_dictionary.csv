@@ -1,0 +1,28 @@
+file,column,datatype,definition,unit,missing_pct,provenance
+customer_interactions.csv,interaction_id,str,Interaction key,ID,0.0,synthetic
+customer_interactions.csv,customer_id,str,Customer key,ID,0.0,synthetic
+customer_interactions.csv,product_id,str,Product key,ID,0.0,synthetic
+customer_interactions.csv,event_timestamp,datetime64[us],Time,datetime,0.0,synthetic
+customer_interactions.csv,event_type,str,"view, wishlist, add_to_cart",category,0.0,synthetic
+customer_interactions.csv,device,str,Device,category,0.0,synthetic
+customer_interactions.csv,dwell_seconds,float64,Time on product page,seconds,5.0,synthetic
+product_catalog.csv,product_id,str,Product key,ID,0.0,synthetic
+product_catalog.csv,category,str,Category,category,0.0,synthetic
+product_catalog.csv,subcategory,str,Subcategory,category,0.0,synthetic
+product_catalog.csv,brand,str,Brand (fictional),category,1.87,synthetic
+product_catalog.csv,price_tier,str,Price tier,category,0.0,synthetic
+product_catalog.csv,price,float64,List price,USD,0.0,synthetic
+product_catalog.csv,launch_date,datetime64[us],Date first available,date,0.0,synthetic
+product_catalog.csv,description,str,Attribute keywords,text,0.0,synthetic
+purchase_history.csv,purchase_id,str,Purchase line key,ID,0.0,synthetic
+purchase_history.csv,customer_id,str,Customer key,ID,0.0,synthetic
+purchase_history.csv,product_id,str,Product key,ID,0.0,synthetic
+purchase_history.csv,purchase_timestamp,datetime64[us],Time,datetime,0.0,synthetic
+purchase_history.csv,quantity,int64,Units,units,0.0,synthetic
+purchase_history.csv,unit_price,float64,Price,USD,0.0,synthetic
+purchase_history.csv,revenue,float64,quantity x price,USD,0.0,synthetic
+product_ratings.csv,rating_id,str,Rating key,ID,0.0,synthetic
+product_ratings.csv,customer_id,str,Customer key,ID,0.0,synthetic
+product_ratings.csv,product_id,str,Product key,ID,0.0,synthetic
+product_ratings.csv,rating,int64,Stars,1-5,0.0,synthetic
+product_ratings.csv,rating_date,datetime64[us],Date,date,0.0,synthetic
