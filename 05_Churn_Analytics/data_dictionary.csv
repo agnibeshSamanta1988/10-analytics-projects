@@ -1,0 +1,30 @@
+file,column,datatype,definition,unit,missing_pct,provenance
+customer_activity.csv,activity_id,str,Monthly activity record key,ID,0.0,synthetic
+customer_activity.csv,customer_id,str,Customer key,ID,0.0,synthetic
+customer_activity.csv,activity_month,datetime64[us],Month (first day),date,0.0,synthetic
+customer_activity.csv,logins,int64,Logins in month (rare tracking faults),count,0.0,synthetic
+customer_activity.csv,session_minutes,float64,Minutes of use,minutes,0.99,synthetic
+customer_activity.csv,features_used,float64,Distinct features used,count 0-10,0.0,synthetic
+customer_activity.csv,support_tickets,int64,Service contacts,count,0.0,synthetic
+customer_activity.csv,complaints,int64,Formal complaints,count,0.0,synthetic
+customer_activity.csv,late_payment,int64,Payment late,0/1,0.0,synthetic
+customer_activity.csv,nps_response,float64,Survey score when answered,0-10,88.04,synthetic
+customer_activity.csv,monthly_charge,float64,Subscription price billed,USD/month,0.0,synthetic
+customer_profiles.csv,customer_id,str,Customer key,ID,0.0,synthetic
+customer_profiles.csv,signup_date,datetime64[ns],Original signup,date,0.0,synthetic
+customer_profiles.csv,age,float64,Age,years,4.09,synthetic
+customer_profiles.csv,gender,str,Gender,category,0.0,synthetic
+customer_profiles.csv,state,str,US state,code,0.0,synthetic
+customer_profiles.csv,region,str,US region,category,0.0,synthetic
+customer_profiles.csv,acquisition_channel,str,Source,category,0.0,synthetic
+customer_profiles.csv,plan_at_signup,str,Initial plan,category,0.0,synthetic
+customer_profiles.csv,contract_type,str,Contract term,category,0.0,synthetic
+customer_profiles.csv,payment_method,str,Payment method,category,0.0,synthetic
+customer_profiles.csv,autopay_enrolled,int64,Auto-pay on,0/1,0.0,synthetic
+customer_profiles.csv,household_size,float64,People in household,count,7.92,synthetic
+subscription_history.csv,event_id,str,Subscription event key,ID,0.0,synthetic
+subscription_history.csv,customer_id,str,Customer key,ID,0.0,synthetic
+subscription_history.csv,event_date,datetime64[us],Event date,date,0.0,synthetic
+subscription_history.csv,event_type,str,"start, billing, renewal, upgrade, price_change, cancel, retention_offer, retention_holdout",category,0.0,synthetic
+subscription_history.csv,monthly_charge,float64,Subscription price billed,USD/month,2.98,synthetic
+subscription_history.csv,cancel_reason,object,Stated reason (cancel events only),category,98.95,synthetic
