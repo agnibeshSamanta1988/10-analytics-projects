@@ -1,0 +1,28 @@
+# Tested with Python 3.14.10 on Windows 11 (see README for notes)
+numpy==2.5.5
+pandas==3.1.1
+scipy==1.18.1
+scikit-learn==1.9.1
+statsmodels==0.15.0
+xgboost==3.4.1
+lightgbm==4.7.0
+shap==0.54.1
+imbalanced-learn==0.14.2
+mlxtend==0.25.0
+prophet==1.5.0
+networkx==3.7
+matplotlib==3.11.2
+seaborn==0.13.2
+plotly==7.2.0
+missingno==0.5.2
+wordcloud==1.9.6
+joblib==1.6.0
+
+# notebook execution
+nbformat==5.11.1
+nbclient==0.11.0
+nbconvert==7.17.2
+ipykernel==7.4.0
+
+# only needed to convert the UCI Excel workbook if real_uci_online_retail_II.csv is missing
+openpyxl==3.1.5
