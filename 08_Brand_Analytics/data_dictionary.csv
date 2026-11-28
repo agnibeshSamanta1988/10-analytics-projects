@@ -1,0 +1,43 @@
+file,column,datatype,definition,unit,missing_pct,provenance
+social_media_posts.csv,post_id,str,Post key,ID,0.0,synthetic
+social_media_posts.csv,posted_at,datetime64[us],Timestamp,datetime,0.0,synthetic
+social_media_posts.csv,platform,str,Social platform,category,0.0,synthetic
+social_media_posts.csv,brand,str,Brand referenced (fictional),category,0.0,synthetic
+social_media_posts.csv,post_text,str,Post text (templated synthetic language),text,0.0,synthetic
+social_media_posts.csv,author_followers,int64,Followers,count,0.0,synthetic
+social_media_posts.csv,impressions,int64,Impressions,count,0.0,synthetic
+social_media_posts.csv,likes,int64,Likes,count,0.0,synthetic
+social_media_posts.csv,shares,int64,Shares,count,0.0,synthetic
+social_media_posts.csv,comments,int64,Comments,count,0.0,synthetic
+social_media_posts.csv,country,str,Country,code,2.96,synthetic
+customer_reviews.csv,review_id,str,Review key,ID,0.0,synthetic
+customer_reviews.csv,review_date,datetime64[us],Date,date,0.0,synthetic
+customer_reviews.csv,brand,str,Brand referenced (fictional),category,0.0,synthetic
+customer_reviews.csv,product_name,str,Product,category,0.0,synthetic
+customer_reviews.csv,retailer,str,Retailer,category,0.0,synthetic
+customer_reviews.csv,rating,int64,Star rating,1-5,0.0,synthetic
+customer_reviews.csv,review_text,str,Review text (templated synthetic language),text,0.0,synthetic
+customer_reviews.csv,verified_purchase,int64,Verified,0/1,0.0,synthetic
+customer_reviews.csv,helpful_votes,int64,Helpful votes,count,0.0,synthetic
+customer_reviews.csv,region,str,Region,category,6.11,synthetic
+brand_mentions.csv,mention_id,str,Mention key,ID,0.0,synthetic
+brand_mentions.csv,mention_date,datetime64[us],Date,date,0.0,synthetic
+brand_mentions.csv,source_type,str,Source,category,0.0,synthetic
+brand_mentions.csv,brand,str,Brand referenced (fictional),category,0.0,synthetic
+brand_mentions.csv,mention_text,str,Mention text,text,0.0,synthetic
+brand_mentions.csv,reach,float64,Estimated audience,people,1.95,synthetic
+survey_responses.csv,response_id,str,Survey record key,ID,0.0,synthetic
+survey_responses.csv,respondent_id,str,Respondent,ID,0.0,synthetic
+survey_responses.csv,survey_wave,datetime64[us],Quarterly wave,date,0.0,synthetic
+survey_responses.csv,age_band,str,Age,category,0.0,synthetic
+survey_responses.csv,gender,str,Gender,category,0.0,synthetic
+survey_responses.csv,weight,float64,Post-stratification weight,ratio,0.0,synthetic
+survey_responses.csv,brand,str,Brand referenced (fictional),category,0.0,synthetic
+survey_responses.csv,aware,int64,Aided awareness,0/1,0.0,synthetic
+survey_responses.csv,quality_score,float64,Quality rating (aware only),1-7,47.74,synthetic
+survey_responses.csv,value_score,float64,Value rating,1-7,47.74,synthetic
+survey_responses.csv,innovation_score,float64,Innovation rating,1-7,47.74,synthetic
+survey_responses.csv,trust_score,float64,Trust rating,1-7,47.74,synthetic
+survey_responses.csv,style_score,float64,Style rating,1-7,47.74,synthetic
+survey_responses.csv,consideration,int64,Would consider,0/1,0.0,synthetic
+survey_responses.csv,preferred,int64,First-choice brand,0/1,0.0,synthetic
