@@ -1,0 +1,46 @@
+file,column,datatype,definition,unit,missing_pct,provenance
+media_spend.csv,spend_id,str,Spend record key,ID,0.0,synthetic
+media_spend.csv,date,datetime64[us],Day,date,0.0,synthetic
+media_spend.csv,region,str,Region,category,0.0,synthetic
+media_spend.csv,channel,str,Media channel (TV via household ACR match),category,0.0,synthetic
+media_spend.csv,tactic,str,Prospecting or retargeting,category,0.0,synthetic
+media_spend.csv,device,str,Device,category,0.0,synthetic
+media_spend.csv,spend_usd,float64,Media cost,USD,0.37,synthetic
+impressions.csv,impression_record_id,str,Impression record key,ID,0.0,synthetic
+impressions.csv,date,datetime64[us],Day,date,0.0,synthetic
+impressions.csv,region,str,Region,category,0.0,synthetic
+impressions.csv,channel,str,Media channel (TV via household ACR match),category,0.0,synthetic
+impressions.csv,tactic,str,Prospecting or retargeting,category,0.0,synthetic
+impressions.csv,device,str,Device,category,0.0,synthetic
+impressions.csv,impressions,int64,Served impressions,count,0.0,synthetic
+impressions.csv,viewable_impressions,int64,Viewable impressions,count,0.0,synthetic
+clicks.csv,click_record_id,str,Click record key,ID,0.0,synthetic
+clicks.csv,date,datetime64[us],Day,date,0.0,synthetic
+clicks.csv,region,str,Region,category,0.0,synthetic
+clicks.csv,channel,str,Media channel (TV via household ACR match),category,0.0,synthetic
+clicks.csv,tactic,str,Prospecting or retargeting,category,0.0,synthetic
+clicks.csv,device,str,Device,category,0.0,synthetic
+clicks.csv,clicks,int64,Clicks,count,0.0,synthetic
+clicks.csv,landing_page_visits,int64,Visits that loaded,count,0.0,synthetic
+conversions.csv,journey_id,str,Path-to-purchase key (30-day window); journeys are a 2% tracked sample,ID,0.0,synthetic
+conversions.csv,user_id,str,Pseudonymous user,ID,0.0,synthetic
+conversions.csv,journey_start_date,datetime64[us],First day of journey,date,0.0,synthetic
+conversions.csv,converted,int64,Journey ended in purchase,0/1,0.0,synthetic
+conversions.csv,conversion_timestamp,datetime64[ns],Purchase time,datetime,92.86,synthetic
+conversions.csv,revenue,float64,Order revenue,USD,0.0,synthetic
+conversions.csv,customer_type,str,New or returning,category,0.0,synthetic
+conversions.csv,region,str,Region,category,0.0,synthetic
+media_touchpoints.csv,touchpoint_id,str,Touchpoint key,ID,0.0,synthetic
+media_touchpoints.csv,user_id,str,Pseudonymous user,ID,0.0,synthetic
+media_touchpoints.csv,journey_id,str,Path-to-purchase key (30-day window); journeys are a 2% tracked sample,ID,0.0,synthetic
+media_touchpoints.csv,touch_timestamp,datetime64[ns],Exposure or click time,datetime,0.0,synthetic
+media_touchpoints.csv,channel,str,Media channel (TV via household ACR match),category,0.0,synthetic
+media_touchpoints.csv,device,str,Device,category,2.02,synthetic
+media_touchpoints.csv,interaction_type,str,view or click,category,0.0,synthetic
+geo_experiment.csv,geo_week_id,str,Geo test record key,ID,0.0,synthetic
+geo_experiment.csv,week_start,datetime64[us],Week commencing,date,0.0,synthetic
+geo_experiment.csv,dma,str,Test market,ID,0.0,synthetic
+geo_experiment.csv,geo_group,str,Randomised arm (matched pairs),category,0.0,synthetic
+geo_experiment.csv,period,str,pre or test,category,0.0,synthetic
+geo_experiment.csv,total_conversions,int64,"All sales conversions in market, all sources",count,0.0,synthetic
+geo_experiment.csv,meta_spend_usd,float64,Meta spend in market,USD,0.0,synthetic
