@@ -1,0 +1,36 @@
+file,column,datatype,definition,unit,missing_pct,provenance
+customer_transactions.csv,transaction_id,str,Transaction key,ID,0.0,synthetic
+customer_transactions.csv,customer_id,str,Customer key,ID,0.0,synthetic
+customer_transactions.csv,transaction_date,datetime64[us],Purchase date,date,0.0,synthetic
+customer_transactions.csv,gross_amount,float64,Order value before discount,USD,0.0,synthetic
+customer_transactions.csv,discount_amount,float64,Discount given,USD,0.0,synthetic
+customer_transactions.csv,net_revenue,float64,gross - discount (contains injected sign errors),USD,0.0,synthetic
+customer_transactions.csv,cost_of_goods,float64,Product cost,USD,0.0,synthetic
+customer_transactions.csv,fulfilment_cost,float64,"Pick, pack, ship",USD,0.0,synthetic
+customer_transactions.csv,returned_flag,int64,Order fully returned,0/1,0.0,synthetic
+customer_transactions.csv,sales_channel,str,Channel,category,1.18,synthetic
+customer_transactions.csv,product_category,str,Lead category,category,0.0,synthetic
+customer_profiles.csv,customer_id,str,Customer key,ID,0.0,synthetic
+customer_profiles.csv,acquisition_date,datetime64[us],First purchase date,date,0.0,synthetic
+customer_profiles.csv,acquisition_channel,str,Acquisition source,category,0.0,synthetic
+customer_profiles.csv,state,str,US state,code,0.0,synthetic
+customer_profiles.csv,region,str,US region,category,0.0,synthetic
+customer_profiles.csv,plan_type,str,Membership plan,category,0.0,synthetic
+customer_profiles.csv,age,float64,Age,years,4.97,synthetic
+customer_profiles.csv,gender,str,Gender,category,1.96,synthetic
+customer_profiles.csv,device_preference,str,Main device,category,0.0,synthetic
+customer_profiles.csv,acquisition_month,str,Cohort month,YYYY-MM,0.0,synthetic
+acquisition_costs.csv,cost_id,str,Cost record key,ID,0.0,synthetic
+acquisition_costs.csv,acquisition_month,str,Cohort month,YYYY-MM,0.0,synthetic
+acquisition_costs.csv,acquisition_channel,str,Acquisition source,category,0.0,synthetic
+acquisition_costs.csv,new_customers,int64,Customers acquired,count,0.0,synthetic
+acquisition_costs.csv,cac_usd,float64,Fully loaded acquisition cost per customer,USD,0.0,synthetic
+acquisition_costs.csv,acquisition_spend_usd,float64,cac_usd x new_customers,USD,0.0,synthetic
+real_uci_online_retail_II.csv,Invoice,str,Invoice number; prefix C = cancellation,ID,,"REAL: UCI Online Retail II, Chen (2019), CC BY 4.0, doi:10.24432/C5CG6D"
+real_uci_online_retail_II.csv,StockCode,str,Product code,ID,,"REAL: UCI Online Retail II, Chen (2019), CC BY 4.0, doi:10.24432/C5CG6D"
+real_uci_online_retail_II.csv,Description,str,Product name,text,,"REAL: UCI Online Retail II, Chen (2019), CC BY 4.0, doi:10.24432/C5CG6D"
+real_uci_online_retail_II.csv,Quantity,int64,Units (negative on cancellations),units,,"REAL: UCI Online Retail II, Chen (2019), CC BY 4.0, doi:10.24432/C5CG6D"
+real_uci_online_retail_II.csv,InvoiceDate,str,Invoice timestamp,datetime,,"REAL: UCI Online Retail II, Chen (2019), CC BY 4.0, doi:10.24432/C5CG6D"
+real_uci_online_retail_II.csv,Price,float64,Unit price,GBP,,"REAL: UCI Online Retail II, Chen (2019), CC BY 4.0, doi:10.24432/C5CG6D"
+real_uci_online_retail_II.csv,Customer ID,float64,Customer identifier,ID,,"REAL: UCI Online Retail II, Chen (2019), CC BY 4.0, doi:10.24432/C5CG6D"
+real_uci_online_retail_II.csv,Country,str,Customer country,text,,"REAL: UCI Online Retail II, Chen (2019), CC BY 4.0, doi:10.24432/C5CG6D"
