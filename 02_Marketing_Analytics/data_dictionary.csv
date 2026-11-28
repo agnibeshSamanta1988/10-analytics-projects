@@ -1,0 +1,36 @@
+file,column,datatype,definition,unit,missing_pct,provenance
+marketing_campaigns.csv,campaign_id,str,Campaign key,ID,0.0,synthetic
+marketing_campaigns.csv,campaign_name,str,Channel | objective | month | variant,text,0.0,synthetic
+marketing_campaigns.csv,channel,str,Media channel,category,0.0,synthetic
+marketing_campaigns.csv,objective,str,Campaign objective,category,0.0,synthetic
+marketing_campaigns.csv,start_date,datetime64[us],Flight start,date,0.0,synthetic
+marketing_campaigns.csv,end_date,datetime64[us],Flight end,date,0.0,synthetic
+marketing_campaigns.csv,creative_format,str,Creative format,category,3.04,synthetic
+marketing_campaigns.csv,audience,str,Target audience,category,0.0,synthetic
+marketing_campaigns.csv,planned_budget_usd,float64,Planned budget,USD,0.0,synthetic
+advertising_spend.csv,spend_id,str,Spend record key,ID,0.0,synthetic
+advertising_spend.csv,date,datetime64[us],Calendar day,date,0.0,synthetic
+advertising_spend.csv,region,str,Sales region,category,0.0,synthetic
+advertising_spend.csv,channel,str,Media channel,category,0.0,synthetic
+advertising_spend.csv,campaign_id,str,Campaign key,ID,0.0,synthetic
+advertising_spend.csv,spend_usd,float64,Actual media spend (contains injected 10x entry errors),USD,0.0,synthetic
+channel_performance.csv,performance_id,str,Performance record key,ID,0.0,synthetic
+channel_performance.csv,date,datetime64[us],Calendar day,date,0.0,synthetic
+channel_performance.csv,region,str,Sales region,category,0.0,synthetic
+channel_performance.csv,channel,str,Media channel,category,0.0,synthetic
+channel_performance.csv,campaign_id,str,Campaign key,ID,0.0,synthetic
+channel_performance.csv,impressions,int64,Ad impressions,count,0.0,synthetic
+channel_performance.csv,clicks,int64,Clicks,count,0.0,synthetic
+channel_performance.csv,leads,float64,Leads captured,count,0.52,synthetic
+channel_performance.csv,conversions,int64,Platform-tracked conversions,count,0.0,synthetic
+channel_performance.csv,platform_attributed_revenue,float64,Revenue claimed by the ad platform (not incremental),USD,2.0,synthetic
+sales.csv,sales_id,str,Sales record key,ID,0.0,synthetic
+sales.csv,date,datetime64[us],Calendar day,date,0.0,synthetic
+sales.csv,region,str,Sales region,category,0.0,synthetic
+sales.csv,product_category,str,Product category,category,0.0,synthetic
+sales.csv,sales_channel,str,Retail or Online,category,0.0,synthetic
+sales.csv,units_sold,int64,Units sold,units,0.0,synthetic
+sales.csv,avg_unit_price,float64,Average realised price,USD,0.0,synthetic
+sales.csv,revenue,float64,Total sales revenue,USD,0.0,synthetic
+sales.csv,promo_flag,int64,Price promotion active,0/1,0.0,synthetic
+sales.csv,holiday_flag,int64,Holiday period,0/1,0.0,synthetic
