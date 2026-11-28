@@ -1,0 +1,38 @@
+file,column,datatype,definition,unit,missing_pct,provenance
+historical_sales.csv,record_id,str,Daily store-SKU record key,ID,0.0,synthetic
+historical_sales.csv,date,datetime64[us],Sales date,date,0.0,synthetic
+historical_sales.csv,store_id,str,Store key,ID,0.0,synthetic
+historical_sales.csv,product_id,str,SKU key,ID,0.0,synthetic
+historical_sales.csv,region,str,Region,category,0.0,synthetic
+historical_sales.csv,store_format,str,Store format,category,0.0,synthetic
+historical_sales.csv,units_sold,int64,Units sold (censored on stock-out days; rare bulk orders),units,0.0,synthetic
+historical_sales.csv,unit_price,float64,Shelf price after discount,USD,0.4,synthetic
+historical_sales.csv,discount_pct,float64,Promotion depth,fraction,0.0,synthetic
+historical_sales.csv,promo_flag,int64,Promotion active,0/1,0.0,synthetic
+historical_sales.csv,holiday_flag,int64,Holiday / peak day,0/1,0.0,synthetic
+historical_sales.csv,avg_temp_c,float64,Average regional temperature,deg C,2.99,synthetic
+historical_sales.csv,stockout_flag,int64,Stock-out occurred,0/1,0.0,synthetic
+historical_sales.csv,revenue,float64,units_sold x unit_price,USD,0.0,synthetic
+customer_features.csv,customer_id,str,Customer key,ID,0.0,synthetic
+customer_features.csv,snapshot_date,str,Feature cut-off date,date,0.0,synthetic
+customer_features.csv,region,str,Region,category,0.0,synthetic
+customer_features.csv,age_band,str,Age band,category,4.93,synthetic
+customer_features.csv,loyalty_tier,str,Loyalty tier at snapshot,category,0.0,synthetic
+customer_features.csv,tenure_months,int64,Months since first purchase,months,0.0,synthetic
+customer_features.csv,orders_last_12m,int64,Orders in 12 months to snapshot,count,0.0,synthetic
+customer_features.csv,orders_last_3m,int64,Orders in 3 months to snapshot,count,0.0,synthetic
+customer_features.csv,days_since_last_order,int64,Recency at snapshot,days,0.0,synthetic
+customer_features.csv,avg_order_value,float64,Average order value,USD,0.0,synthetic
+customer_features.csv,web_visits_last_30d,int64,"Site visits, 30 days to snapshot",count,0.0,synthetic
+customer_features.csv,email_open_rate,float64,Email open rate,fraction,8.95,synthetic
+customer_features.csv,preferred_category,str,Most purchased category,category,0.0,synthetic
+customer_features.csv,purchased_next_90d,int64,TARGET: bought in 90 days after snapshot,0/1,0.0,synthetic
+product_features.csv,product_id,str,SKU key,ID,0.0,synthetic
+product_features.csv,category,str,Product category,category,0.0,synthetic
+product_features.csv,brand_tier,str,Brand tier,category,0.0,synthetic
+product_features.csv,base_price,float64,2022 base price,USD,0.0,synthetic
+product_features.csv,unit_cost,float64,Unit cost,USD,0.0,synthetic
+product_features.csv,pack_size,int64,Units per pack,count,0.0,synthetic
+product_features.csv,shelf_life_days,int64,Shelf life,days,0.0,synthetic
+product_features.csv,supplier_lead_time_days,int64,Replenishment lead time,days,0.0,synthetic
+product_features.csv,launch_year,int64,Year launched,year,0.0,synthetic
