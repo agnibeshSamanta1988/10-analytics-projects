@@ -1,0 +1,33 @@
+file,column,datatype,definition,unit,missing_pct,provenance
+product_prices.csv,price_id,str,Price record key,ID,0.0,synthetic
+product_prices.csv,week_start,datetime64[us],Week commencing,date,0.0,synthetic
+product_prices.csv,product_id,str,Product key,ID,0.0,synthetic
+product_prices.csv,region,str,Region,category,0.0,synthetic
+product_prices.csv,regular_price,float64,Price before promotion,USD,0.0,synthetic
+product_prices.csv,selling_price,float64,Price charged,USD,0.0,synthetic
+product_prices.csv,discount_pct,float64,Temporary price reduction,fraction,0.0,synthetic
+product_prices.csv,unit_cost,float64,Landed cost (follows commodity index),USD,0.0,synthetic
+product_prices.csv,product_name,str,Product name,text,0.0,synthetic
+product_prices.csv,category,str,Category,category,0.0,synthetic
+product_prices.csv,substitute_group,str,Set of close substitutes,ID,0.0,synthetic
+sales_transactions.csv,sales_id,str,Sales record key,ID,0.0,synthetic
+sales_transactions.csv,week_start,datetime64[us],Week commencing,date,0.0,synthetic
+sales_transactions.csv,product_id,str,Product key,ID,0.0,synthetic
+sales_transactions.csv,region,str,Region,category,0.0,synthetic
+sales_transactions.csv,customer_segment,str,Shopper segment,category,0.0,synthetic
+sales_transactions.csv,units_sold,int64,Units sold (rare bulk orders),units,0.0,synthetic
+sales_transactions.csv,unit_price,float64,Realised shelf price,USD,0.0,synthetic
+sales_transactions.csv,revenue,float64,units x price,USD,0.0,synthetic
+competitor_prices.csv,competitor_price_id,str,Competitor record key,ID,0.0,synthetic
+competitor_prices.csv,week_start,datetime64[us],Week commencing,date,0.0,synthetic
+competitor_prices.csv,product_id,str,Product key,ID,0.0,synthetic
+competitor_prices.csv,region,str,Region,category,0.0,synthetic
+competitor_prices.csv,competitor,str,Competitor (fictional),category,0.0,synthetic
+competitor_prices.csv,competitor_price,float64,Observed competitor price,USD,3.53,synthetic
+promotions.csv,promotion_id,str,Promotion key,ID,0.0,synthetic
+promotions.csv,week_start,datetime64[us],Week commencing,date,0.0,synthetic
+promotions.csv,product_id,str,Product key,ID,0.0,synthetic
+promotions.csv,region,str,Region,category,0.0,synthetic
+promotions.csv,discount_pct,float64,Temporary price reduction,fraction,0.0,synthetic
+promotions.csv,promo_type,str,Mechanic,category,0.0,synthetic
+promotions.csv,promo_cost_usd,float64,Fixed cost of feature/display,USD,0.0,synthetic
