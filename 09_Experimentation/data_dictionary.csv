@@ -1,0 +1,37 @@
+file,column,datatype,definition,unit,missing_pct,provenance
+experiment_assignments.csv,user_id,str,User key (market key for EXP003 assignments),ID,0.0,synthetic
+experiment_assignments.csv,experiment_id,str,EXP001 randomised offer; EXP002 self-selected app; EXP003 market rollout,category,0.0,synthetic
+experiment_assignments.csv,variant,str,treatment or control,category,0.0,synthetic
+experiment_assignments.csv,assignment_date,datetime64[us],Enrolment date,date,0.0,synthetic
+experiment_assignments.csv,user_segment,str,Lifecycle segment at assignment,category,0.0,synthetic
+experiment_assignments.csv,device,str,Device,category,1.02,synthetic
+experiment_assignments.csv,region,str,Region,category,0.0,synthetic
+experiment_assignments.csv,tenure_days,int64,Account age at assignment,days,0.0,synthetic
+experiment_assignments.csv,pre_sessions_28d,int64,Sessions in 28 days BEFORE assignment,count,0.0,synthetic
+experiment_assignments.csv,pre_orders_28d,int64,Orders in 28 days before,count,0.0,synthetic
+experiment_assignments.csv,pre_revenue_28d,float64,Revenue in 28 days before,USD,0.0,synthetic
+control_group.csv,user_id,str,User key (market key for EXP003 assignments),ID,0.0,synthetic
+control_group.csv,experiment_id,str,EXP001 randomised offer; EXP002 self-selected app; EXP003 market rollout,category,0.0,synthetic
+control_group.csv,variant,str,treatment or control,category,0.0,synthetic
+control_group.csv,exposed,int64,Actually saw/received the treatment,0/1,0.0,synthetic
+control_group.csv,converted,int64,Purchased in window (EXP002: spend > $12),0/1,0.0,synthetic
+control_group.csv,revenue,float64,Revenue in observation window (net of discount),USD,0.0,synthetic
+control_group.csv,gross_margin,float64,Revenue minus product cost,USD,0.0,synthetic
+control_group.csv,sessions,int64,Sessions in window,count,0.0,synthetic
+control_group.csv,observation_days,int64,Window length,days,0.0,synthetic
+treatment_group.csv,user_id,str,User key (market key for EXP003 assignments),ID,0.0,synthetic
+treatment_group.csv,experiment_id,str,EXP001 randomised offer; EXP002 self-selected app; EXP003 market rollout,category,0.0,synthetic
+treatment_group.csv,variant,str,treatment or control,category,0.0,synthetic
+treatment_group.csv,exposed,int64,Actually saw/received the treatment,0/1,0.0,synthetic
+treatment_group.csv,converted,int64,Purchased in window (EXP002: spend > $12),0/1,0.0,synthetic
+treatment_group.csv,revenue,float64,Revenue in observation window (net of discount),USD,0.0,synthetic
+treatment_group.csv,gross_margin,float64,Revenue minus product cost,USD,0.0,synthetic
+treatment_group.csv,sessions,int64,Sessions in window,count,0.0,synthetic
+treatment_group.csv,observation_days,int64,Window length,days,0.0,synthetic
+conversion_events.csv,event_id,str,Event key,ID,0.0,synthetic
+conversion_events.csv,experiment_id,str,EXP001 randomised offer; EXP002 self-selected app; EXP003 market rollout,category,0.0,synthetic
+conversion_events.csv,user_id,str,User key (market key for EXP003 assignments),ID,0.0,synthetic
+conversion_events.csv,market,str,Region or market,category,0.0,synthetic
+conversion_events.csv,event_date,datetime64[us],Event date,date,0.0,synthetic
+conversion_events.csv,event_type,str,Event,category,0.0,synthetic
+conversion_events.csv,revenue,float64,Revenue in observation window (net of discount),USD,0.0,synthetic
