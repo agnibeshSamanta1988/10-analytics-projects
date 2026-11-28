@@ -1,0 +1,31 @@
+file,column,datatype,definition,unit,missing_pct,provenance
+customers.csv,customer_id,str,Unique customer key,ID,0.0,synthetic
+customers.csv,signup_date,datetime64[us],Date of first purchase / account creation,date,0.0,synthetic
+customers.csv,age,float64,Customer age,years,3.98,synthetic
+customers.csv,gender,str,Self-reported gender,category,2.0,synthetic
+customers.csv,city,str,Primary metro,text,0.0,synthetic
+customers.csv,state,str,US state code,code,0.0,synthetic
+customers.csv,region,str,US census region,category,0.0,synthetic
+customers.csv,income_band,str,Household income band,USD,6.9,synthetic
+customers.csv,acquisition_channel,str,Channel that acquired the customer,category,0.0,synthetic
+customers.csv,loyalty_member,int64,Loyalty programme member,0/1,0.0,synthetic
+customers.csv,email_opt_in,int64,Consented to marketing email,0/1,0.0,synthetic
+transactions.csv,transaction_line_id,str,Unique order-line key (duplicates are injected double-loads),ID,0.0,synthetic
+transactions.csv,order_id,str,Order key,ID,0.0,synthetic
+transactions.csv,customer_id,str,Unique customer key,ID,0.0,synthetic
+transactions.csv,product_id,str,Unique product key,ID,0.0,synthetic
+transactions.csv,order_timestamp,datetime64[ns],Order date and time,datetime,0.0,synthetic
+transactions.csv,channel,str,Sales channel,category,0.0,synthetic
+transactions.csv,payment_method,str,Payment type,category,1.52,synthetic
+transactions.csv,quantity,int64,Units on the line (includes rare bulk orders),units,0.0,synthetic
+transactions.csv,unit_price,float64,Price per unit before discount,USD,0.0,synthetic
+transactions.csv,discount_pct,float64,Discount applied,fraction,0.0,synthetic
+transactions.csv,line_revenue,float64,quantity x unit_price x (1 - discount),USD,0.0,synthetic
+products.csv,product_id,str,Unique product key,ID,0.0,synthetic
+products.csv,product_name,str,Product display name,text,0.0,synthetic
+products.csv,category,str,Product category,category,0.0,synthetic
+products.csv,subcategory,str,Product subcategory,category,0.0,synthetic
+products.csv,brand,str,Product brand (fictional),category,0.0,synthetic
+products.csv,list_price,float64,Base list price (2022),USD,0.0,synthetic
+products.csv,unit_cost,float64,Landed unit cost,USD,0.0,synthetic
+products.csv,launch_date,datetime64[us],Launch date,date,0.0,synthetic

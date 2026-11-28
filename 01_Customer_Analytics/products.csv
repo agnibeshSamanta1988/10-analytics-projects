@@ -1,0 +1,1201 @@
+product_id,product_name,category,subcategory,brand,list_price,unit_cost,launch_date
+P00001,BasecampCo Coffee Beans 0001,Coffee & Tea,Coffee Beans,BasecampCo,19.27,8.66,2021-04-17
+P00002,Everyday Coffee Beans 0002,Coffee & Tea,Coffee Beans,Everyday,15.09,8.13,2020-06-28
+P00003,Pure Origin Coffee Beans 0003,Coffee & Tea,Coffee Beans,Pure Origin,18.57,7.67,2019-10-30
+P00004,Meridian Coffee Beans 0004,Coffee & Tea,Coffee Beans,Meridian,12.8,7.35,2021-03-17
+P00005,Aurora Coffee Beans 0005,Coffee & Tea,Coffee Beans,Aurora,15.75,9.44,2020-11-15
+P00006,Pure Origin Coffee Beans 0006,Coffee & Tea,Coffee Beans,Pure Origin,9.75,4.31,2021-08-25
+P00007,Meridian Coffee Beans 0007,Coffee & Tea,Coffee Beans,Meridian,14.98,8.21,2021-08-13
+P00008,Hearth & Co Coffee Beans 0008,Coffee & Tea,Coffee Beans,Hearth & Co,29.76,17.2,2020-09-09
+P00009,Hearth & Co Coffee Beans 0009,Coffee & Tea,Coffee Beans,Hearth & Co,19.21,8.7,2021-03-05
+P00010,BasecampCo Coffee Beans 0010,Coffee & Tea,Coffee Beans,BasecampCo,24.78,14.07,2020-06-01
+P00011,Meridian Coffee Beans 0011,Coffee & Tea,Coffee Beans,Meridian,18.65,11.7,2019-10-21
+P00012,Everyday Coffee Beans 0012,Coffee & Tea,Coffee Beans,Everyday,17.15,10.08,2019-10-29
+P00013,Pure Origin Coffee Beans 0013,Coffee & Tea,Coffee Beans,Pure Origin,17.09,7.35,2021-06-22
+P00014,Everyday Coffee Beans 0014,Coffee & Tea,Coffee Beans,Everyday,14.64,9.02,2021-11-13
+P00015,Aurora Coffee Beans 0015,Coffee & Tea,Coffee Beans,Aurora,19.43,10.96,2020-08-31
+P00016,Meridian Coffee Beans 0016,Coffee & Tea,Coffee Beans,Meridian,13.49,5.95,2021-09-02
+P00017,Aurora Coffee Beans 0017,Coffee & Tea,Coffee Beans,Aurora,16.41,6.94,2019-08-20
+P00018,Everyday Coffee Beans 0018,Coffee & Tea,Coffee Beans,Everyday,36.69,14.3,2020-10-15
+P00019,Hearth & Co Coffee Beans 0019,Coffee & Tea,Coffee Beans,Hearth & Co,18.4,11.38,2020-01-05
+P00020,BasecampCo Coffee Beans 0020,Coffee & Tea,Coffee Beans,BasecampCo,14.41,9.23,2019-10-22
+P00021,Pure Origin Coffee Beans 0021,Coffee & Tea,Coffee Beans,Pure Origin,21.19,12.65,2020-04-21
+P00022,Pure Origin Coffee Beans 0022,Coffee & Tea,Coffee Beans,Pure Origin,18.1,8.8,2021-03-28
+P00023,BasecampCo Coffee Beans 0023,Coffee & Tea,Coffee Beans,BasecampCo,15.21,8.62,2020-12-16
+P00024,Pure Origin Coffee Beans 0024,Coffee & Tea,Coffee Beans,Pure Origin,12.29,5.45,2021-10-15
+P00025,Aurora Coffee Beans 0025,Coffee & Tea,Coffee Beans,Aurora,15.59,8.53,2021-02-15
+P00026,Meridian Coffee Beans 0026,Coffee & Tea,Coffee Beans,Meridian,14.54,5.88,2021-02-25
+P00027,Hearth & Co Coffee Beans 0027,Coffee & Tea,Coffee Beans,Hearth & Co,16.44,7.38,2020-10-31
+P00028,Aurora Coffee Beans 0028,Coffee & Tea,Coffee Beans,Aurora,17.87,9.47,2020-01-14
+P00029,Pure Origin Coffee Beans 0029,Coffee & Tea,Coffee Beans,Pure Origin,17.45,9.57,2020-09-04
+P00030,Everyday Coffee Beans 0030,Coffee & Tea,Coffee Beans,Everyday,12.84,8.25,2021-01-27
+P00031,Pure Origin Coffee Beans 0031,Coffee & Tea,Coffee Beans,Pure Origin,18.48,7.49,2020-12-25
+P00032,Hearth & Co Coffee Beans 0032,Coffee & Tea,Coffee Beans,Hearth & Co,17.97,10.93,2019-08-30
+P00033,Everyday Coffee Beans 0033,Coffee & Tea,Coffee Beans,Everyday,11.23,6.22,2019-09-21
+P00034,Meridian Coffee Beans 0034,Coffee & Tea,Coffee Beans,Meridian,17.59,8.88,2020-08-14
+P00035,Meridian Coffee Beans 0035,Coffee & Tea,Coffee Beans,Meridian,15.86,6.89,2020-06-07
+P00036,Meridian Coffee Beans 0036,Coffee & Tea,Coffee Beans,Meridian,17.81,7.42,2021-01-11
+P00037,Meridian Coffee Beans 0037,Coffee & Tea,Coffee Beans,Meridian,12.3,6.96,2021-05-25
+P00038,Hearth & Co Coffee Beans 0038,Coffee & Tea,Coffee Beans,Hearth & Co,14.9,7.1,2021-09-03
+P00039,Meridian Coffee Beans 0039,Coffee & Tea,Coffee Beans,Meridian,15.2,7.34,2020-03-17
+P00040,Meridian Coffee Beans 0040,Coffee & Tea,Coffee Beans,Meridian,11.83,6.45,2020-08-27
+P00041,Hearth & Co Coffee Beans 0041,Coffee & Tea,Coffee Beans,Hearth & Co,18.32,7.83,2021-06-10
+P00042,Hearth & Co Coffee Beans 0042,Coffee & Tea,Coffee Beans,Hearth & Co,14.95,8.29,2021-10-08
+P00043,Aurora Coffee Beans 0043,Coffee & Tea,Coffee Beans,Aurora,17.75,8.37,2019-09-13
+P00044,Meridian Coffee Beans 0044,Coffee & Tea,Coffee Beans,Meridian,12.52,6.41,2020-09-14
+P00045,Meridian Coffee Beans 0045,Coffee & Tea,Coffee Beans,Meridian,11.34,5.56,2021-11-05
+P00046,Aurora Coffee Beans 0046,Coffee & Tea,Coffee Beans,Aurora,12.04,5.89,2021-10-29
+P00047,Aurora Coffee Beans 0047,Coffee & Tea,Coffee Beans,Aurora,9.31,4.37,2021-10-04
+P00048,BasecampCo Coffee Beans 0048,Coffee & Tea,Coffee Beans,BasecampCo,13.25,6.61,2020-12-12
+P00049,BasecampCo Coffee Beans 0049,Coffee & Tea,Coffee Beans,BasecampCo,17.77,9.18,2021-06-15
+P00050,Everyday Coffee Beans 0050,Coffee & Tea,Coffee Beans,Everyday,23.19,12.76,2020-08-28
+P00051,Everyday Coffee Beans 0051,Coffee & Tea,Coffee Beans,Everyday,21.66,10.43,2019-08-12
+P00052,Pure Origin Coffee Beans 0052,Coffee & Tea,Coffee Beans,Pure Origin,22.48,13.83,2021-10-04
+P00053,Meridian Coffee Beans 0053,Coffee & Tea,Coffee Beans,Meridian,22.46,14.32,2021-03-02
+P00054,Pure Origin Coffee Beans 0054,Coffee & Tea,Coffee Beans,Pure Origin,27.81,13.25,2019-11-15
+P00055,Pure Origin Coffee Beans 0055,Coffee & Tea,Coffee Beans,Pure Origin,17.01,6.51,2020-01-01
+P00056,Meridian Coffee Beans 0056,Coffee & Tea,Coffee Beans,Meridian,20.58,12.85,2021-05-19
+P00057,Meridian Coffee Beans 0057,Coffee & Tea,Coffee Beans,Meridian,19.12,7.5,2019-11-15
+P00058,Everyday Coffee Beans 0058,Coffee & Tea,Coffee Beans,Everyday,8.44,4.56,2019-09-21
+P00059,Meridian Coffee Beans 0059,Coffee & Tea,Coffee Beans,Meridian,16.9,7.79,2021-10-29
+P00060,Everyday Coffee Beans 0060,Coffee & Tea,Coffee Beans,Everyday,16.47,7.64,2021-11-11
+P00061,Meridian Coffee Filters 0061,Coffee & Tea,Coffee Filters,Meridian,7.83,4.99,2020-05-08
+P00062,BasecampCo Coffee Filters 0062,Coffee & Tea,Coffee Filters,BasecampCo,6.23,2.95,2019-10-28
+P00063,Everyday Coffee Filters 0063,Coffee & Tea,Coffee Filters,Everyday,5.89,2.63,2021-06-18
+P00064,Hearth & Co Coffee Filters 0064,Coffee & Tea,Coffee Filters,Hearth & Co,6.23,3.33,2020-07-26
+P00065,Hearth & Co Coffee Filters 0065,Coffee & Tea,Coffee Filters,Hearth & Co,8.54,5.29,2021-01-21
+P00066,Everyday Coffee Filters 0066,Coffee & Tea,Coffee Filters,Everyday,7.98,4.47,2020-12-30
+P00067,Aurora Coffee Filters 0067,Coffee & Tea,Coffee Filters,Aurora,10.34,5.1,2021-03-21
+P00068,Pure Origin Coffee Filters 0068,Coffee & Tea,Coffee Filters,Pure Origin,5.14,2.38,2021-04-27
+P00069,BasecampCo Coffee Filters 0069,Coffee & Tea,Coffee Filters,BasecampCo,9.44,5.24,2020-10-05
+P00070,Meridian Coffee Filters 0070,Coffee & Tea,Coffee Filters,Meridian,11.51,5.57,2020-02-03
+P00071,Everyday Coffee Filters 0071,Coffee & Tea,Coffee Filters,Everyday,5.62,3.26,2020-04-01
+P00072,Meridian Coffee Filters 0072,Coffee & Tea,Coffee Filters,Meridian,7.22,4.01,2021-08-17
+P00073,BasecampCo Coffee Filters 0073,Coffee & Tea,Coffee Filters,BasecampCo,4.71,2.84,2019-07-17
+P00074,Hearth & Co Coffee Filters 0074,Coffee & Tea,Coffee Filters,Hearth & Co,3.47,1.67,2021-09-11
+P00075,Pure Origin Coffee Filters 0075,Coffee & Tea,Coffee Filters,Pure Origin,4.97,2.27,2020-06-03
+P00076,Everyday Coffee Filters 0076,Coffee & Tea,Coffee Filters,Everyday,7.09,4.17,2021-06-08
+P00077,Aurora Coffee Filters 0077,Coffee & Tea,Coffee Filters,Aurora,7.41,4.01,2020-11-27
+P00078,Pure Origin Coffee Filters 0078,Coffee & Tea,Coffee Filters,Pure Origin,6.34,3.74,2020-09-19
+P00079,Pure Origin Coffee Filters 0079,Coffee & Tea,Coffee Filters,Pure Origin,8.26,3.39,2021-04-16
+P00080,Meridian Coffee Filters 0080,Coffee & Tea,Coffee Filters,Meridian,7.66,3.9,2021-08-14
+P00081,BasecampCo Coffee Filters 0081,Coffee & Tea,Coffee Filters,BasecampCo,11.38,6.28,2021-07-07
+P00082,Meridian Coffee Filters 0082,Coffee & Tea,Coffee Filters,Meridian,4.86,2.76,2020-01-24
+P00083,BasecampCo Coffee Filters 0083,Coffee & Tea,Coffee Filters,BasecampCo,5.57,2.26,2020-11-21
+P00084,Aurora Coffee Filters 0084,Coffee & Tea,Coffee Filters,Aurora,6.0,3.22,2020-01-05
+P00085,BasecampCo Coffee Filters 0085,Coffee & Tea,Coffee Filters,BasecampCo,5.91,2.79,2020-03-13
+P00086,Meridian Coffee Filters 0086,Coffee & Tea,Coffee Filters,Meridian,6.18,3.27,2020-03-02
+P00087,Hearth & Co Coffee Filters 0087,Coffee & Tea,Coffee Filters,Hearth & Co,12.9,6.79,2020-10-01
+P00088,BasecampCo Coffee Filters 0088,Coffee & Tea,Coffee Filters,BasecampCo,6.36,3.4,2020-03-28
+P00089,BasecampCo Coffee Filters 0089,Coffee & Tea,Coffee Filters,BasecampCo,8.27,4.54,2020-09-05
+P00090,Aurora Coffee Filters 0090,Coffee & Tea,Coffee Filters,Aurora,4.84,2.49,2021-09-29
+P00091,Meridian Coffee Filters 0091,Coffee & Tea,Coffee Filters,Meridian,5.83,3.3,2021-01-30
+P00092,Aurora Coffee Filters 0092,Coffee & Tea,Coffee Filters,Aurora,8.71,3.81,2021-10-11
+P00093,BasecampCo Coffee Filters 0093,Coffee & Tea,Coffee Filters,BasecampCo,9.04,4.11,2021-04-05
+P00094,BasecampCo Coffee Filters 0094,Coffee & Tea,Coffee Filters,BasecampCo,4.6,2.28,2020-07-21
+P00095,Aurora Coffee Filters 0095,Coffee & Tea,Coffee Filters,Aurora,12.04,5.97,2021-02-20
+P00096,Pure Origin Coffee Filters 0096,Coffee & Tea,Coffee Filters,Pure Origin,7.81,5.01,2019-12-23
+P00097,Aurora Coffee Filters 0097,Coffee & Tea,Coffee Filters,Aurora,5.73,2.74,2020-11-10
+P00098,BasecampCo Coffee Filters 0098,Coffee & Tea,Coffee Filters,BasecampCo,7.9,5.02,2020-07-11
+P00099,Meridian Coffee Filters 0099,Coffee & Tea,Coffee Filters,Meridian,5.92,3.56,2020-03-17
+P00100,Hearth & Co Coffee Filters 0100,Coffee & Tea,Coffee Filters,Hearth & Co,4.79,2.56,2021-06-20
+P00101,Everyday Coffee Filters 0101,Coffee & Tea,Coffee Filters,Everyday,7.35,4.52,2021-01-08
+P00102,Hearth & Co Coffee Filters 0102,Coffee & Tea,Coffee Filters,Hearth & Co,8.69,4.09,2021-07-23
+P00103,BasecampCo Coffee Filters 0103,Coffee & Tea,Coffee Filters,BasecampCo,9.25,3.69,2019-08-21
+P00104,Everyday Coffee Filters 0104,Coffee & Tea,Coffee Filters,Everyday,4.53,2.06,2021-10-07
+P00105,Pure Origin Coffee Filters 0105,Coffee & Tea,Coffee Filters,Pure Origin,5.46,2.16,2020-06-22
+P00106,Meridian Coffee Filters 0106,Coffee & Tea,Coffee Filters,Meridian,6.65,3.02,2020-11-16
+P00107,Meridian Coffee Filters 0107,Coffee & Tea,Coffee Filters,Meridian,9.21,4.88,2021-09-22
+P00108,Pure Origin Coffee Filters 0108,Coffee & Tea,Coffee Filters,Pure Origin,9.84,4.34,2020-04-27
+P00109,Aurora Coffee Filters 0109,Coffee & Tea,Coffee Filters,Aurora,6.3,2.72,2020-11-19
+P00110,Aurora Coffee Filters 0110,Coffee & Tea,Coffee Filters,Aurora,5.09,2.94,2020-08-23
+P00111,Aurora Coffee Filters 0111,Coffee & Tea,Coffee Filters,Aurora,8.11,3.16,2020-08-17
+P00112,Hearth & Co Coffee Filters 0112,Coffee & Tea,Coffee Filters,Hearth & Co,6.17,2.76,2021-07-07
+P00113,Meridian Coffee Filters 0113,Coffee & Tea,Coffee Filters,Meridian,7.82,3.07,2020-02-25
+P00114,Everyday Coffee Filters 0114,Coffee & Tea,Coffee Filters,Everyday,9.22,4.49,2021-02-12
+P00115,Hearth & Co Coffee Filters 0115,Coffee & Tea,Coffee Filters,Hearth & Co,8.22,5.4,2021-08-31
+P00116,Aurora Coffee Filters 0116,Coffee & Tea,Coffee Filters,Aurora,5.37,2.36,2019-12-04
+P00117,Everyday Coffee Filters 0117,Coffee & Tea,Coffee Filters,Everyday,5.07,2.38,2021-06-03
+P00118,Everyday Coffee Filters 0118,Coffee & Tea,Coffee Filters,Everyday,4.72,1.98,2020-06-20
+P00119,BasecampCo Coffee Filters 0119,Coffee & Tea,Coffee Filters,BasecampCo,8.51,5.44,2020-03-15
+P00120,Aurora Coffee Filters 0120,Coffee & Tea,Coffee Filters,Aurora,9.42,3.74,2021-07-20
+P00121,Aurora Tea 0121,Coffee & Tea,Tea,Aurora,8.37,4.41,2019-11-11
+P00122,Pure Origin Tea 0122,Coffee & Tea,Tea,Pure Origin,9.53,5.77,2021-07-10
+P00123,Aurora Tea 0123,Coffee & Tea,Tea,Aurora,8.56,5.39,2020-04-11
+P00124,Aurora Tea 0124,Coffee & Tea,Tea,Aurora,10.54,4.48,2020-02-02
+P00125,BasecampCo Tea 0125,Coffee & Tea,Tea,BasecampCo,8.74,5.73,2019-12-18
+P00126,Aurora Tea 0126,Coffee & Tea,Tea,Aurora,8.73,4.96,2020-09-03
+P00127,BasecampCo Tea 0127,Coffee & Tea,Tea,BasecampCo,15.18,5.97,2021-01-11
+P00128,Aurora Tea 0128,Coffee & Tea,Tea,Aurora,13.89,8.85,2021-09-29
+P00129,Everyday Tea 0129,Coffee & Tea,Tea,Everyday,11.0,6.49,2021-08-29
+P00130,Everyday Tea 0130,Coffee & Tea,Tea,Everyday,14.7,7.44,2019-10-15
+P00131,BasecampCo Tea 0131,Coffee & Tea,Tea,BasecampCo,9.31,5.29,2020-09-07
+P00132,Pure Origin Tea 0132,Coffee & Tea,Tea,Pure Origin,12.3,6.02,2019-09-27
+P00133,Aurora Tea 0133,Coffee & Tea,Tea,Aurora,8.5,5.28,2020-03-19
+P00134,Hearth & Co Tea 0134,Coffee & Tea,Tea,Hearth & Co,8.93,3.8,2020-06-02
+P00135,Everyday Tea 0135,Coffee & Tea,Tea,Everyday,14.02,6.83,2020-07-14
+P00136,Hearth & Co Tea 0136,Coffee & Tea,Tea,Hearth & Co,7.91,4.35,2021-10-30
+P00137,BasecampCo Tea 0137,Coffee & Tea,Tea,BasecampCo,9.72,5.68,2021-06-30
+P00138,BasecampCo Tea 0138,Coffee & Tea,Tea,BasecampCo,7.97,3.34,2020-02-06
+P00139,Everyday Tea 0139,Coffee & Tea,Tea,Everyday,7.79,3.91,2021-01-28
+P00140,Hearth & Co Tea 0140,Coffee & Tea,Tea,Hearth & Co,10.83,5.59,2021-08-02
+P00141,Aurora Tea 0141,Coffee & Tea,Tea,Aurora,10.96,6.61,2021-10-03
+P00142,Meridian Tea 0142,Coffee & Tea,Tea,Meridian,7.24,3.12,2020-11-15
+P00143,Hearth & Co Tea 0143,Coffee & Tea,Tea,Hearth & Co,18.94,11.68,2020-11-17
+P00144,Everyday Tea 0144,Coffee & Tea,Tea,Everyday,16.01,8.49,2020-10-30
+P00145,Everyday Tea 0145,Coffee & Tea,Tea,Everyday,8.45,4.66,2019-11-14
+P00146,Meridian Tea 0146,Coffee & Tea,Tea,Meridian,11.93,4.85,2019-12-11
+P00147,BasecampCo Tea 0147,Coffee & Tea,Tea,BasecampCo,11.15,7.08,2020-08-09
+P00148,Pure Origin Tea 0148,Coffee & Tea,Tea,Pure Origin,9.06,4.37,2021-01-17
+P00149,Everyday Tea 0149,Coffee & Tea,Tea,Everyday,7.62,3.82,2020-12-31
+P00150,Meridian Tea 0150,Coffee & Tea,Tea,Meridian,10.72,6.93,2021-09-22
+P00151,Aurora Tea 0151,Coffee & Tea,Tea,Aurora,10.19,5.38,2020-11-17
+P00152,Everyday Tea 0152,Coffee & Tea,Tea,Everyday,14.63,7.22,2021-05-19
+P00153,BasecampCo Tea 0153,Coffee & Tea,Tea,BasecampCo,11.14,4.34,2020-09-14
+P00154,Everyday Tea 0154,Coffee & Tea,Tea,Everyday,8.2,4.8,2021-05-18
+P00155,Everyday Tea 0155,Coffee & Tea,Tea,Everyday,8.93,4.63,2020-05-08
+P00156,Everyday Tea 0156,Coffee & Tea,Tea,Everyday,10.63,5.08,2020-03-14
+P00157,Pure Origin Tea 0157,Coffee & Tea,Tea,Pure Origin,13.78,6.3,2020-12-23
+P00158,BasecampCo Tea 0158,Coffee & Tea,Tea,BasecampCo,7.88,3.24,2021-08-23
+P00159,BasecampCo Tea 0159,Coffee & Tea,Tea,BasecampCo,11.44,4.7,2020-03-15
+P00160,Everyday Tea 0160,Coffee & Tea,Tea,Everyday,15.06,8.59,2020-01-22
+P00161,Meridian Tea 0161,Coffee & Tea,Tea,Meridian,7.33,4.81,2020-11-26
+P00162,Meridian Tea 0162,Coffee & Tea,Tea,Meridian,15.53,6.52,2020-08-08
+P00163,Hearth & Co Tea 0163,Coffee & Tea,Tea,Hearth & Co,9.29,3.65,2020-02-14
+P00164,Hearth & Co Tea 0164,Coffee & Tea,Tea,Hearth & Co,10.58,4.14,2021-01-22
+P00165,Everyday Tea 0165,Coffee & Tea,Tea,Everyday,9.34,4.62,2020-11-18
+P00166,Hearth & Co Tea 0166,Coffee & Tea,Tea,Hearth & Co,11.83,4.85,2021-11-07
+P00167,Hearth & Co Tea 0167,Coffee & Tea,Tea,Hearth & Co,12.25,5.34,2021-10-20
+P00168,Aurora Tea 0168,Coffee & Tea,Tea,Aurora,12.36,6.09,2021-04-22
+P00169,Hearth & Co Tea 0169,Coffee & Tea,Tea,Hearth & Co,22.37,11.32,2021-08-27
+P00170,Everyday Tea 0170,Coffee & Tea,Tea,Everyday,5.63,3.07,2019-08-27
+P00171,Meridian Tea 0171,Coffee & Tea,Tea,Meridian,9.44,5.67,2020-02-20
+P00172,Hearth & Co Tea 0172,Coffee & Tea,Tea,Hearth & Co,7.64,3.81,2019-08-21
+P00173,BasecampCo Tea 0173,Coffee & Tea,Tea,BasecampCo,10.2,6.27,2021-03-05
+P00174,Aurora Tea 0174,Coffee & Tea,Tea,Aurora,8.96,4.25,2021-04-13
+P00175,Meridian Tea 0175,Coffee & Tea,Tea,Meridian,10.08,5.55,2021-06-28
+P00176,Pure Origin Tea 0176,Coffee & Tea,Tea,Pure Origin,10.71,4.52,2019-12-31
+P00177,BasecampCo Tea 0177,Coffee & Tea,Tea,BasecampCo,9.25,4.82,2020-03-22
+P00178,Aurora Tea 0178,Coffee & Tea,Tea,Aurora,13.76,8.05,2019-10-24
+P00179,BasecampCo Tea 0179,Coffee & Tea,Tea,BasecampCo,7.36,3.49,2021-05-15
+P00180,Meridian Tea 0180,Coffee & Tea,Tea,Meridian,9.42,4.37,2019-07-25
+P00181,Meridian Mugs 0181,Coffee & Tea,Mugs,Meridian,13.87,5.41,2019-12-05
+P00182,Pure Origin Mugs 0182,Coffee & Tea,Mugs,Pure Origin,19.68,9.68,2019-07-19
+P00183,Aurora Mugs 0183,Coffee & Tea,Mugs,Aurora,9.72,5.7,2020-03-10
+P00184,Meridian Mugs 0184,Coffee & Tea,Mugs,Meridian,9.99,5.57,2020-08-23
+P00185,Pure Origin Mugs 0185,Coffee & Tea,Mugs,Pure Origin,15.82,9.26,2019-12-18
+P00186,Aurora Mugs 0186,Coffee & Tea,Mugs,Aurora,14.09,7.46,2021-07-07
+P00187,Everyday Mugs 0187,Coffee & Tea,Mugs,Everyday,9.51,6.15,2021-07-14
+P00188,Hearth & Co Mugs 0188,Coffee & Tea,Mugs,Hearth & Co,18.66,9.0,2019-10-20
+P00189,Hearth & Co Mugs 0189,Coffee & Tea,Mugs,Hearth & Co,14.78,6.94,2019-08-27
+P00190,Meridian Mugs 0190,Coffee & Tea,Mugs,Meridian,12.7,7.97,2020-03-16
+P00191,Meridian Mugs 0191,Coffee & Tea,Mugs,Meridian,12.69,5.42,2020-12-12
+P00192,Meridian Mugs 0192,Coffee & Tea,Mugs,Meridian,14.21,6.89,2020-11-20
+P00193,Pure Origin Mugs 0193,Coffee & Tea,Mugs,Pure Origin,12.6,8.26,2021-08-18
+P00194,Aurora Mugs 0194,Coffee & Tea,Mugs,Aurora,15.07,9.67,2021-03-14
+P00195,Pure Origin Mugs 0195,Coffee & Tea,Mugs,Pure Origin,15.1,7.58,2020-07-05
+P00196,BasecampCo Mugs 0196,Coffee & Tea,Mugs,BasecampCo,10.44,5.27,2020-10-12
+P00197,Everyday Mugs 0197,Coffee & Tea,Mugs,Everyday,9.25,5.66,2021-07-05
+P00198,Everyday Mugs 0198,Coffee & Tea,Mugs,Everyday,20.92,10.22,2020-03-10
+P00199,BasecampCo Mugs 0199,Coffee & Tea,Mugs,BasecampCo,12.08,4.66,2020-02-09
+P00200,Hearth & Co Mugs 0200,Coffee & Tea,Mugs,Hearth & Co,21.65,9.44,2020-09-01
+P00201,Everyday Mugs 0201,Coffee & Tea,Mugs,Everyday,14.42,9.36,2019-12-22
+P00202,Hearth & Co Mugs 0202,Coffee & Tea,Mugs,Hearth & Co,6.97,4.32,2020-01-17
+P00203,Hearth & Co Mugs 0203,Coffee & Tea,Mugs,Hearth & Co,14.9,9.21,2020-01-26
+P00204,Pure Origin Mugs 0204,Coffee & Tea,Mugs,Pure Origin,11.09,6.36,2021-11-26
+P00205,Aurora Mugs 0205,Coffee & Tea,Mugs,Aurora,7.78,3.57,2021-05-21
+P00206,Meridian Mugs 0206,Coffee & Tea,Mugs,Meridian,13.83,7.74,2020-01-10
+P00207,Aurora Mugs 0207,Coffee & Tea,Mugs,Aurora,10.4,6.74,2020-12-29
+P00208,Aurora Mugs 0208,Coffee & Tea,Mugs,Aurora,13.11,7.22,2021-05-15
+P00209,Hearth & Co Mugs 0209,Coffee & Tea,Mugs,Hearth & Co,18.58,8.55,2020-01-20
+P00210,Hearth & Co Mugs 0210,Coffee & Tea,Mugs,Hearth & Co,16.92,8.02,2020-04-09
+P00211,Everyday Mugs 0211,Coffee & Tea,Mugs,Everyday,14.02,6.68,2021-11-28
+P00212,Meridian Mugs 0212,Coffee & Tea,Mugs,Meridian,14.12,8.97,2020-07-03
+P00213,Pure Origin Mugs 0213,Coffee & Tea,Mugs,Pure Origin,14.12,5.37,2020-02-21
+P00214,Meridian Mugs 0214,Coffee & Tea,Mugs,Meridian,11.63,6.91,2021-04-30
+P00215,Aurora Mugs 0215,Coffee & Tea,Mugs,Aurora,10.64,5.42,2021-03-04
+P00216,Aurora Mugs 0216,Coffee & Tea,Mugs,Aurora,12.25,5.69,2020-01-18
+P00217,Everyday Mugs 0217,Coffee & Tea,Mugs,Everyday,14.25,6.18,2020-06-29
+P00218,Meridian Mugs 0218,Coffee & Tea,Mugs,Meridian,11.18,7.17,2020-06-07
+P00219,BasecampCo Mugs 0219,Coffee & Tea,Mugs,BasecampCo,12.87,6.38,2021-04-09
+P00220,Aurora Mugs 0220,Coffee & Tea,Mugs,Aurora,13.75,9.06,2020-03-05
+P00221,BasecampCo Mugs 0221,Coffee & Tea,Mugs,BasecampCo,10.77,5.52,2021-09-02
+P00222,Everyday Mugs 0222,Coffee & Tea,Mugs,Everyday,17.89,11.65,2020-09-17
+P00223,Aurora Mugs 0223,Coffee & Tea,Mugs,Aurora,18.98,10.33,2020-03-12
+P00224,Meridian Mugs 0224,Coffee & Tea,Mugs,Meridian,14.33,6.66,2021-09-08
+P00225,BasecampCo Mugs 0225,Coffee & Tea,Mugs,BasecampCo,10.73,6.51,2021-05-19
+P00226,Pure Origin Mugs 0226,Coffee & Tea,Mugs,Pure Origin,8.29,3.86,2020-05-13
+P00227,Meridian Mugs 0227,Coffee & Tea,Mugs,Meridian,7.17,4.41,2021-01-16
+P00228,Hearth & Co Mugs 0228,Coffee & Tea,Mugs,Hearth & Co,18.42,10.47,2020-02-03
+P00229,Aurora Mugs 0229,Coffee & Tea,Mugs,Aurora,14.39,6.85,2020-03-23
+P00230,Meridian Mugs 0230,Coffee & Tea,Mugs,Meridian,11.73,6.29,2019-12-13
+P00231,Hearth & Co Mugs 0231,Coffee & Tea,Mugs,Hearth & Co,9.32,4.66,2021-05-21
+P00232,Meridian Mugs 0232,Coffee & Tea,Mugs,Meridian,13.04,5.25,2019-11-15
+P00233,Hearth & Co Mugs 0233,Coffee & Tea,Mugs,Hearth & Co,17.33,11.39,2021-02-18
+P00234,Aurora Mugs 0234,Coffee & Tea,Mugs,Aurora,14.78,6.07,2020-09-23
+P00235,Aurora Mugs 0235,Coffee & Tea,Mugs,Aurora,10.45,5.43,2021-11-29
+P00236,Hearth & Co Mugs 0236,Coffee & Tea,Mugs,Hearth & Co,29.58,17.51,2019-10-01
+P00237,Hearth & Co Mugs 0237,Coffee & Tea,Mugs,Hearth & Co,15.63,9.29,2021-08-11
+P00238,Aurora Mugs 0238,Coffee & Tea,Mugs,Aurora,9.87,4.65,2021-05-28
+P00239,Hearth & Co Mugs 0239,Coffee & Tea,Mugs,Hearth & Co,15.07,8.64,2021-10-30
+P00240,BasecampCo Mugs 0240,Coffee & Tea,Mugs,BasecampCo,15.15,6.85,2021-08-28
+P00241,Meridian Cookware 0241,Kitchen,Cookware,Meridian,64.76,33.85,2020-08-16
+P00242,Everyday Cookware 0242,Kitchen,Cookware,Everyday,59.02,27.33,2020-02-19
+P00243,BasecampCo Cookware 0243,Kitchen,Cookware,BasecampCo,39.12,22.48,2021-03-20
+P00244,Meridian Cookware 0244,Kitchen,Cookware,Meridian,59.34,26.99,2020-02-03
+P00245,Pure Origin Cookware 0245,Kitchen,Cookware,Pure Origin,43.75,25.21,2021-11-03
+P00246,Meridian Cookware 0246,Kitchen,Cookware,Meridian,55.7,30.95,2019-09-06
+P00247,Pure Origin Cookware 0247,Kitchen,Cookware,Pure Origin,53.2,25.27,2021-02-28
+P00248,Pure Origin Cookware 0248,Kitchen,Cookware,Pure Origin,64.01,28.8,2020-03-18
+P00249,Hearth & Co Cookware 0249,Kitchen,Cookware,Hearth & Co,57.2,35.59,2020-10-27
+P00250,BasecampCo Cookware 0250,Kitchen,Cookware,BasecampCo,49.61,30.33,2020-01-11
+P00251,Pure Origin Cookware 0251,Kitchen,Cookware,Pure Origin,106.35,68.44,2020-08-01
+P00252,Meridian Cookware 0252,Kitchen,Cookware,Meridian,49.58,28.14,2020-10-01
+P00253,Everyday Cookware 0253,Kitchen,Cookware,Everyday,49.24,30.86,2021-09-20
+P00254,BasecampCo Cookware 0254,Kitchen,Cookware,BasecampCo,60.79,25.05,2021-06-09
+P00255,Aurora Cookware 0255,Kitchen,Cookware,Aurora,61.28,28.87,2019-08-19
+P00256,Pure Origin Cookware 0256,Kitchen,Cookware,Pure Origin,69.64,40.74,2021-07-07
+P00257,Meridian Cookware 0257,Kitchen,Cookware,Meridian,37.32,15.48,2021-04-26
+P00258,Aurora Cookware 0258,Kitchen,Cookware,Aurora,46.88,26.47,2019-09-04
+P00259,Pure Origin Cookware 0259,Kitchen,Cookware,Pure Origin,71.81,31.76,2019-12-16
+P00260,Meridian Cookware 0260,Kitchen,Cookware,Meridian,58.01,35.57,2021-02-21
+P00261,Everyday Cookware 0261,Kitchen,Cookware,Everyday,58.27,33.27,2019-11-09
+P00262,Everyday Cookware 0262,Kitchen,Cookware,Everyday,37.55,20.2,2021-11-25
+P00263,Everyday Cookware 0263,Kitchen,Cookware,Everyday,37.42,23.19,2021-05-03
+P00264,Hearth & Co Cookware 0264,Kitchen,Cookware,Hearth & Co,43.68,19.36,2020-04-01
+P00265,BasecampCo Cookware 0265,Kitchen,Cookware,BasecampCo,57.19,36.27,2019-09-03
+P00266,Meridian Cookware 0266,Kitchen,Cookware,Meridian,65.95,33.06,2020-11-19
+P00267,Everyday Cookware 0267,Kitchen,Cookware,Everyday,67.89,40.23,2019-08-30
+P00268,BasecampCo Cookware 0268,Kitchen,Cookware,BasecampCo,33.24,13.84,2019-09-30
+P00269,Pure Origin Cookware 0269,Kitchen,Cookware,Pure Origin,53.0,29.49,2019-08-12
+P00270,Aurora Cookware 0270,Kitchen,Cookware,Aurora,54.98,33.83,2020-05-04
+P00271,Pure Origin Cookware 0271,Kitchen,Cookware,Pure Origin,48.49,30.19,2019-11-07
+P00272,Everyday Cookware 0272,Kitchen,Cookware,Everyday,48.71,23.08,2019-12-12
+P00273,Aurora Cookware 0273,Kitchen,Cookware,Aurora,40.97,20.83,2019-08-16
+P00274,Everyday Cookware 0274,Kitchen,Cookware,Everyday,49.1,25.11,2021-09-10
+P00275,Aurora Cookware 0275,Kitchen,Cookware,Aurora,29.35,18.58,2020-01-02
+P00276,Everyday Cookware 0276,Kitchen,Cookware,Everyday,74.67,38.61,2020-12-06
+P00277,Meridian Cookware 0277,Kitchen,Cookware,Meridian,56.6,28.9,2020-11-13
+P00278,Meridian Cookware 0278,Kitchen,Cookware,Meridian,78.43,51.03,2020-05-12
+P00279,Aurora Cookware 0279,Kitchen,Cookware,Aurora,43.61,20.94,2021-11-18
+P00280,Hearth & Co Cookware 0280,Kitchen,Cookware,Hearth & Co,34.55,19.64,2020-07-14
+P00281,BasecampCo Cookware 0281,Kitchen,Cookware,BasecampCo,85.19,53.62,2021-05-26
+P00282,BasecampCo Cookware 0282,Kitchen,Cookware,BasecampCo,30.81,18.72,2020-11-14
+P00283,Aurora Cookware 0283,Kitchen,Cookware,Aurora,39.21,16.02,2019-11-24
+P00284,Pure Origin Cookware 0284,Kitchen,Cookware,Pure Origin,65.32,43.02,2020-01-26
+P00285,Aurora Cookware 0285,Kitchen,Cookware,Aurora,77.23,29.71,2020-10-13
+P00286,Hearth & Co Cookware 0286,Kitchen,Cookware,Hearth & Co,45.05,23.38,2020-03-26
+P00287,Hearth & Co Cookware 0287,Kitchen,Cookware,Hearth & Co,50.92,30.19,2021-06-09
+P00288,BasecampCo Cookware 0288,Kitchen,Cookware,BasecampCo,50.26,21.08,2021-02-04
+P00289,Aurora Cookware 0289,Kitchen,Cookware,Aurora,61.68,27.76,2019-12-11
+P00290,BasecampCo Cookware 0290,Kitchen,Cookware,BasecampCo,42.83,27.76,2021-09-22
+P00291,BasecampCo Cookware 0291,Kitchen,Cookware,BasecampCo,62.81,31.65,2020-03-04
+P00292,Meridian Cookware 0292,Kitchen,Cookware,Meridian,67.67,38.18,2019-11-03
+P00293,Meridian Cookware 0293,Kitchen,Cookware,Meridian,52.48,30.87,2020-12-08
+P00294,Pure Origin Cookware 0294,Kitchen,Cookware,Pure Origin,55.24,28.18,2021-05-09
+P00295,Everyday Cookware 0295,Kitchen,Cookware,Everyday,97.29,63.64,2020-07-04
+P00296,Pure Origin Cookware 0296,Kitchen,Cookware,Pure Origin,58.45,34.46,2019-11-05
+P00297,Everyday Cookware 0297,Kitchen,Cookware,Everyday,48.58,29.0,2020-02-28
+P00298,Aurora Cookware 0298,Kitchen,Cookware,Aurora,71.3,37.65,2020-12-22
+P00299,Pure Origin Cookware 0299,Kitchen,Cookware,Pure Origin,73.7,31.03,2020-05-24
+P00300,Everyday Cookware 0300,Kitchen,Cookware,Everyday,45.18,26.61,2020-03-09
+P00301,Pure Origin Utensils 0301,Kitchen,Utensils,Pure Origin,13.8,5.83,2020-10-06
+P00302,Pure Origin Utensils 0302,Kitchen,Utensils,Pure Origin,25.67,15.72,2020-02-04
+P00303,Aurora Utensils 0303,Kitchen,Utensils,Aurora,24.21,14.76,2020-10-31
+P00304,Pure Origin Utensils 0304,Kitchen,Utensils,Pure Origin,24.84,10.11,2021-03-06
+P00305,Hearth & Co Utensils 0305,Kitchen,Utensils,Hearth & Co,27.08,12.95,2020-10-30
+P00306,BasecampCo Utensils 0306,Kitchen,Utensils,BasecampCo,13.26,6.28,2021-06-03
+P00307,Everyday Utensils 0307,Kitchen,Utensils,Everyday,11.72,5.51,2020-06-15
+P00308,Aurora Utensils 0308,Kitchen,Utensils,Aurora,22.99,12.61,2020-01-10
+P00309,BasecampCo Utensils 0309,Kitchen,Utensils,BasecampCo,22.65,14.82,2020-09-26
+P00310,Pure Origin Utensils 0310,Kitchen,Utensils,Pure Origin,18.57,7.65,2021-05-02
+P00311,BasecampCo Utensils 0311,Kitchen,Utensils,BasecampCo,21.45,13.26,2021-03-13
+P00312,Everyday Utensils 0312,Kitchen,Utensils,Everyday,14.68,5.73,2019-09-05
+P00313,Aurora Utensils 0313,Kitchen,Utensils,Aurora,13.75,8.98,2019-11-14
+P00314,Meridian Utensils 0314,Kitchen,Utensils,Meridian,17.33,9.45,2020-12-27
+P00315,Pure Origin Utensils 0315,Kitchen,Utensils,Pure Origin,19.83,10.05,2020-09-03
+P00316,Aurora Utensils 0316,Kitchen,Utensils,Aurora,20.84,9.36,2020-01-31
+P00317,Meridian Utensils 0317,Kitchen,Utensils,Meridian,17.32,7.99,2019-08-11
+P00318,BasecampCo Utensils 0318,Kitchen,Utensils,BasecampCo,20.76,13.44,2020-06-27
+P00319,Hearth & Co Utensils 0319,Kitchen,Utensils,Hearth & Co,24.24,11.35,2021-11-07
+P00320,Everyday Utensils 0320,Kitchen,Utensils,Everyday,20.13,8.03,2020-05-28
+P00321,Aurora Utensils 0321,Kitchen,Utensils,Aurora,15.74,7.14,2019-11-07
+P00322,Pure Origin Utensils 0322,Kitchen,Utensils,Pure Origin,27.35,17.57,2020-06-12
+P00323,Hearth & Co Utensils 0323,Kitchen,Utensils,Hearth & Co,13.26,7.43,2019-09-14
+P00324,BasecampCo Utensils 0324,Kitchen,Utensils,BasecampCo,18.76,7.78,2019-12-12
+P00325,Meridian Utensils 0325,Kitchen,Utensils,Meridian,28.87,14.64,2021-09-13
+P00326,Aurora Utensils 0326,Kitchen,Utensils,Aurora,33.2,21.3,2021-06-12
+P00327,BasecampCo Utensils 0327,Kitchen,Utensils,BasecampCo,26.83,12.94,2020-07-22
+P00328,Meridian Utensils 0328,Kitchen,Utensils,Meridian,16.0,8.96,2020-10-25
+P00329,Hearth & Co Utensils 0329,Kitchen,Utensils,Hearth & Co,11.41,6.18,2021-05-11
+P00330,BasecampCo Utensils 0330,Kitchen,Utensils,BasecampCo,15.82,6.37,2020-08-22
+P00331,Pure Origin Utensils 0331,Kitchen,Utensils,Pure Origin,17.65,9.67,2020-11-02
+P00332,Everyday Utensils 0332,Kitchen,Utensils,Everyday,18.44,9.38,2020-10-10
+P00333,Aurora Utensils 0333,Kitchen,Utensils,Aurora,13.86,8.71,2019-12-17
+P00334,Meridian Utensils 0334,Kitchen,Utensils,Meridian,15.69,7.41,2020-07-20
+P00335,Aurora Utensils 0335,Kitchen,Utensils,Aurora,18.95,10.91,2019-11-13
+P00336,BasecampCo Utensils 0336,Kitchen,Utensils,BasecampCo,18.23,9.4,2021-06-03
+P00337,Meridian Utensils 0337,Kitchen,Utensils,Meridian,24.87,11.12,2020-06-24
+P00338,Meridian Utensils 0338,Kitchen,Utensils,Meridian,20.76,10.11,2020-07-19
+P00339,BasecampCo Utensils 0339,Kitchen,Utensils,BasecampCo,20.87,11.36,2021-10-04
+P00340,BasecampCo Utensils 0340,Kitchen,Utensils,BasecampCo,15.7,9.54,2020-10-18
+P00341,Aurora Utensils 0341,Kitchen,Utensils,Aurora,18.33,11.73,2019-12-26
+P00342,Pure Origin Utensils 0342,Kitchen,Utensils,Pure Origin,11.01,5.44,2021-06-22
+P00343,Pure Origin Utensils 0343,Kitchen,Utensils,Pure Origin,16.21,6.3,2020-09-18
+P00344,Everyday Utensils 0344,Kitchen,Utensils,Everyday,12.04,6.29,2020-07-03
+P00345,BasecampCo Utensils 0345,Kitchen,Utensils,BasecampCo,18.64,9.48,2021-08-12
+P00346,Hearth & Co Utensils 0346,Kitchen,Utensils,Hearth & Co,20.65,12.21,2021-07-20
+P00347,Aurora Utensils 0347,Kitchen,Utensils,Aurora,18.55,8.31,2021-06-10
+P00348,BasecampCo Utensils 0348,Kitchen,Utensils,BasecampCo,26.36,14.51,2021-07-25
+P00349,Meridian Utensils 0349,Kitchen,Utensils,Meridian,15.16,9.94,2020-10-06
+P00350,Pure Origin Utensils 0350,Kitchen,Utensils,Pure Origin,17.55,8.7,2020-08-13
+P00351,Everyday Utensils 0351,Kitchen,Utensils,Everyday,15.64,9.83,2020-09-14
+P00352,Meridian Utensils 0352,Kitchen,Utensils,Meridian,16.58,8.37,2021-07-14
+P00353,Everyday Utensils 0353,Kitchen,Utensils,Everyday,25.07,10.82,2019-08-31
+P00354,Aurora Utensils 0354,Kitchen,Utensils,Aurora,12.7,4.84,2021-08-23
+P00355,BasecampCo Utensils 0355,Kitchen,Utensils,BasecampCo,27.24,11.85,2021-04-16
+P00356,Aurora Utensils 0356,Kitchen,Utensils,Aurora,25.31,10.84,2019-11-04
+P00357,Hearth & Co Utensils 0357,Kitchen,Utensils,Hearth & Co,20.86,7.96,2019-08-11
+P00358,Meridian Utensils 0358,Kitchen,Utensils,Meridian,16.47,7.25,2020-01-14
+P00359,BasecampCo Utensils 0359,Kitchen,Utensils,BasecampCo,19.11,9.41,2021-08-27
+P00360,Everyday Utensils 0360,Kitchen,Utensils,Everyday,16.27,9.12,2021-06-16
+P00361,Everyday Small Appliances 0361,Kitchen,Small Appliances,Everyday,128.73,76.87,2020-08-15
+P00362,BasecampCo Small Appliances 0362,Kitchen,Small Appliances,BasecampCo,66.99,35.82,2019-08-13
+P00363,BasecampCo Small Appliances 0363,Kitchen,Small Appliances,BasecampCo,69.59,36.52,2020-01-22
+P00364,Pure Origin Small Appliances 0364,Kitchen,Small Appliances,Pure Origin,89.8,39.62,2021-01-18
+P00365,Hearth & Co Small Appliances 0365,Kitchen,Small Appliances,Hearth & Co,47.42,21.06,2021-09-30
+P00366,Aurora Small Appliances 0366,Kitchen,Small Appliances,Aurora,128.65,59.45,2019-12-21
+P00367,Meridian Small Appliances 0367,Kitchen,Small Appliances,Meridian,82.04,44.86,2019-07-27
+P00368,Everyday Small Appliances 0368,Kitchen,Small Appliances,Everyday,107.62,60.68,2020-08-26
+P00369,Everyday Small Appliances 0369,Kitchen,Small Appliances,Everyday,92.99,41.65,2021-09-14
+P00370,Pure Origin Small Appliances 0370,Kitchen,Small Appliances,Pure Origin,57.1,24.15,2019-08-13
+P00371,BasecampCo Small Appliances 0371,Kitchen,Small Appliances,BasecampCo,89.94,35.31,2019-09-20
+P00372,Aurora Small Appliances 0372,Kitchen,Small Appliances,Aurora,98.88,63.61,2019-09-06
+P00373,Everyday Small Appliances 0373,Kitchen,Small Appliances,Everyday,65.96,30.58,2020-01-10
+P00374,Aurora Small Appliances 0374,Kitchen,Small Appliances,Aurora,68.96,40.89,2019-08-01
+P00375,BasecampCo Small Appliances 0375,Kitchen,Small Appliances,BasecampCo,68.2,36.62,2020-05-04
+P00376,BasecampCo Small Appliances 0376,Kitchen,Small Appliances,BasecampCo,108.1,48.75,2021-08-21
+P00377,Meridian Small Appliances 0377,Kitchen,Small Appliances,Meridian,64.84,39.77,2020-10-08
+P00378,BasecampCo Small Appliances 0378,Kitchen,Small Appliances,BasecampCo,70.7,30.91,2021-11-23
+P00379,Everyday Small Appliances 0379,Kitchen,Small Appliances,Everyday,86.98,35.17,2020-09-07
+P00380,Hearth & Co Small Appliances 0380,Kitchen,Small Appliances,Hearth & Co,91.59,47.82,2020-12-17
+P00381,BasecampCo Small Appliances 0381,Kitchen,Small Appliances,BasecampCo,76.33,45.5,2019-10-25
+P00382,Meridian Small Appliances 0382,Kitchen,Small Appliances,Meridian,131.6,53.4,2021-09-18
+P00383,Aurora Small Appliances 0383,Kitchen,Small Appliances,Aurora,133.15,70.47,2021-09-08
+P00384,Hearth & Co Small Appliances 0384,Kitchen,Small Appliances,Hearth & Co,64.59,29.58,2019-11-11
+P00385,Everyday Small Appliances 0385,Kitchen,Small Appliances,Everyday,139.48,86.67,2020-08-19
+P00386,BasecampCo Small Appliances 0386,Kitchen,Small Appliances,BasecampCo,99.79,39.12,2021-10-28
+P00387,Hearth & Co Small Appliances 0387,Kitchen,Small Appliances,Hearth & Co,104.89,44.94,2020-05-01
+P00388,Everyday Small Appliances 0388,Kitchen,Small Appliances,Everyday,108.04,50.63,2020-07-06
+P00389,Meridian Small Appliances 0389,Kitchen,Small Appliances,Meridian,62.69,32.91,2021-02-05
+P00390,Aurora Small Appliances 0390,Kitchen,Small Appliances,Aurora,64.52,34.87,2021-05-01
+P00391,Meridian Small Appliances 0391,Kitchen,Small Appliances,Meridian,100.11,56.99,2019-08-11
+P00392,Hearth & Co Small Appliances 0392,Kitchen,Small Appliances,Hearth & Co,73.97,29.05,2020-04-22
+P00393,Aurora Small Appliances 0393,Kitchen,Small Appliances,Aurora,177.91,89.18,2019-07-30
+P00394,Hearth & Co Small Appliances 0394,Kitchen,Small Appliances,Hearth & Co,79.27,50.7,2021-04-13
+P00395,Meridian Small Appliances 0395,Kitchen,Small Appliances,Meridian,112.46,57.72,2020-10-23
+P00396,Everyday Small Appliances 0396,Kitchen,Small Appliances,Everyday,69.47,28.41,2020-06-16
+P00397,Pure Origin Small Appliances 0397,Kitchen,Small Appliances,Pure Origin,152.77,86.7,2021-10-15
+P00398,Everyday Small Appliances 0398,Kitchen,Small Appliances,Everyday,142.38,71.5,2020-04-25
+P00399,Aurora Small Appliances 0399,Kitchen,Small Appliances,Aurora,60.91,36.87,2020-02-14
+P00400,Meridian Small Appliances 0400,Kitchen,Small Appliances,Meridian,97.15,40.44,2021-03-19
+P00401,Pure Origin Small Appliances 0401,Kitchen,Small Appliances,Pure Origin,90.91,58.57,2019-08-12
+P00402,Meridian Small Appliances 0402,Kitchen,Small Appliances,Meridian,131.23,71.42,2019-11-14
+P00403,Meridian Small Appliances 0403,Kitchen,Small Appliances,Meridian,48.4,30.66,2020-11-28
+P00404,Meridian Small Appliances 0404,Kitchen,Small Appliances,Meridian,81.72,38.26,2021-01-11
+P00405,Aurora Small Appliances 0405,Kitchen,Small Appliances,Aurora,110.58,53.86,2021-08-25
+P00406,BasecampCo Small Appliances 0406,Kitchen,Small Appliances,BasecampCo,80.67,43.36,2020-07-20
+P00407,Everyday Small Appliances 0407,Kitchen,Small Appliances,Everyday,74.61,39.28,2020-04-07
+P00408,Pure Origin Small Appliances 0408,Kitchen,Small Appliances,Pure Origin,60.42,32.7,2019-08-28
+P00409,Aurora Small Appliances 0409,Kitchen,Small Appliances,Aurora,95.66,42.18,2020-01-11
+P00410,Everyday Small Appliances 0410,Kitchen,Small Appliances,Everyday,82.64,50.07,2021-09-11
+P00411,Pure Origin Small Appliances 0411,Kitchen,Small Appliances,Pure Origin,60.18,25.39,2021-11-30
+P00412,Meridian Small Appliances 0412,Kitchen,Small Appliances,Meridian,89.94,56.42,2021-06-11
+P00413,BasecampCo Small Appliances 0413,Kitchen,Small Appliances,BasecampCo,72.49,35.89,2021-05-02
+P00414,Everyday Small Appliances 0414,Kitchen,Small Appliances,Everyday,93.11,58.8,2019-08-24
+P00415,Pure Origin Small Appliances 0415,Kitchen,Small Appliances,Pure Origin,104.38,59.11,2019-09-28
+P00416,BasecampCo Small Appliances 0416,Kitchen,Small Appliances,BasecampCo,114.63,71.46,2019-12-24
+P00417,BasecampCo Small Appliances 0417,Kitchen,Small Appliances,BasecampCo,95.12,48.64,2021-05-24
+P00418,BasecampCo Small Appliances 0418,Kitchen,Small Appliances,BasecampCo,67.28,39.79,2020-05-18
+P00419,BasecampCo Small Appliances 0419,Kitchen,Small Appliances,BasecampCo,82.35,38.57,2021-05-20
+P00420,Everyday Small Appliances 0420,Kitchen,Small Appliances,Everyday,79.12,34.5,2020-03-17
+P00421,Meridian Storage 0421,Kitchen,Storage,Meridian,30.37,19.56,2021-02-23
+P00422,Everyday Storage 0422,Kitchen,Storage,Everyday,19.6,8.12,2021-07-15
+P00423,BasecampCo Storage 0423,Kitchen,Storage,BasecampCo,34.5,16.31,2020-02-26
+P00424,Hearth & Co Storage 0424,Kitchen,Storage,Hearth & Co,23.27,14.1,2021-02-04
+P00425,Everyday Storage 0425,Kitchen,Storage,Everyday,27.78,15.52,2019-08-06
+P00426,Hearth & Co Storage 0426,Kitchen,Storage,Hearth & Co,20.94,9.66,2019-08-28
+P00427,Aurora Storage 0427,Kitchen,Storage,Aurora,32.04,20.44,2019-12-31
+P00428,Meridian Storage 0428,Kitchen,Storage,Meridian,20.21,11.55,2020-07-15
+P00429,Everyday Storage 0429,Kitchen,Storage,Everyday,35.6,22.8,2020-05-23
+P00430,Aurora Storage 0430,Kitchen,Storage,Aurora,26.17,16.88,2020-03-30
+P00431,BasecampCo Storage 0431,Kitchen,Storage,BasecampCo,28.72,14.02,2021-10-16
+P00432,Meridian Storage 0432,Kitchen,Storage,Meridian,27.18,17.46,2021-02-16
+P00433,BasecampCo Storage 0433,Kitchen,Storage,BasecampCo,19.18,11.42,2020-09-26
+P00434,Everyday Storage 0434,Kitchen,Storage,Everyday,33.56,15.51,2020-04-13
+P00435,Hearth & Co Storage 0435,Kitchen,Storage,Hearth & Co,15.92,8.73,2019-09-23
+P00436,Hearth & Co Storage 0436,Kitchen,Storage,Hearth & Co,24.14,13.61,2021-06-27
+P00437,BasecampCo Storage 0437,Kitchen,Storage,BasecampCo,28.73,18.24,2020-03-15
+P00438,Pure Origin Storage 0438,Kitchen,Storage,Pure Origin,30.55,17.35,2020-07-25
+P00439,Aurora Storage 0439,Kitchen,Storage,Aurora,20.03,9.94,2019-11-17
+P00440,Aurora Storage 0440,Kitchen,Storage,Aurora,20.78,12.51,2021-08-29
+P00441,Meridian Storage 0441,Kitchen,Storage,Meridian,22.19,11.29,2021-01-19
+P00442,Pure Origin Storage 0442,Kitchen,Storage,Pure Origin,18.16,10.53,2020-12-30
+P00443,Pure Origin Storage 0443,Kitchen,Storage,Pure Origin,22.05,9.28,2021-08-03
+P00444,Hearth & Co Storage 0444,Kitchen,Storage,Hearth & Co,18.69,8.62,2021-09-25
+P00445,Meridian Storage 0445,Kitchen,Storage,Meridian,26.48,11.66,2020-06-14
+P00446,Everyday Storage 0446,Kitchen,Storage,Everyday,22.28,13.55,2020-10-13
+P00447,BasecampCo Storage 0447,Kitchen,Storage,BasecampCo,19.05,12.08,2020-04-08
+P00448,BasecampCo Storage 0448,Kitchen,Storage,BasecampCo,19.38,7.8,2020-01-24
+P00449,Everyday Storage 0449,Kitchen,Storage,Everyday,24.27,11.63,2021-11-16
+P00450,Meridian Storage 0450,Kitchen,Storage,Meridian,18.99,11.69,2020-05-01
+P00451,Pure Origin Storage 0451,Kitchen,Storage,Pure Origin,16.46,9.92,2021-05-05
+P00452,BasecampCo Storage 0452,Kitchen,Storage,BasecampCo,17.71,8.02,2020-03-10
+P00453,Meridian Storage 0453,Kitchen,Storage,Meridian,24.76,14.08,2019-07-28
+P00454,Pure Origin Storage 0454,Kitchen,Storage,Pure Origin,14.83,7.85,2021-02-13
+P00455,Pure Origin Storage 0455,Kitchen,Storage,Pure Origin,23.87,15.02,2020-02-15
+P00456,Aurora Storage 0456,Kitchen,Storage,Aurora,28.75,18.06,2021-11-10
+P00457,Everyday Storage 0457,Kitchen,Storage,Everyday,19.92,8.61,2019-12-08
+P00458,Pure Origin Storage 0458,Kitchen,Storage,Pure Origin,21.57,13.1,2021-02-03
+P00459,BasecampCo Storage 0459,Kitchen,Storage,BasecampCo,16.0,7.58,2019-12-29
+P00460,Everyday Storage 0460,Kitchen,Storage,Everyday,18.14,7.4,2020-05-29
+P00461,BasecampCo Storage 0461,Kitchen,Storage,BasecampCo,20.11,11.85,2020-06-10
+P00462,BasecampCo Storage 0462,Kitchen,Storage,BasecampCo,25.29,10.67,2020-04-23
+P00463,BasecampCo Storage 0463,Kitchen,Storage,BasecampCo,21.06,9.46,2021-03-27
+P00464,Meridian Storage 0464,Kitchen,Storage,Meridian,17.46,8.08,2021-06-28
+P00465,Aurora Storage 0465,Kitchen,Storage,Aurora,20.23,13.3,2019-12-15
+P00466,Meridian Storage 0466,Kitchen,Storage,Meridian,17.08,11.17,2019-08-21
+P00467,Pure Origin Storage 0467,Kitchen,Storage,Pure Origin,35.94,23.11,2021-07-25
+P00468,Everyday Storage 0468,Kitchen,Storage,Everyday,19.8,8.2,2020-09-23
+P00469,Pure Origin Storage 0469,Kitchen,Storage,Pure Origin,34.18,20.93,2021-09-13
+P00470,Aurora Storage 0470,Kitchen,Storage,Aurora,15.56,9.21,2020-11-21
+P00471,Meridian Storage 0471,Kitchen,Storage,Meridian,18.19,8.95,2020-01-26
+P00472,Everyday Storage 0472,Kitchen,Storage,Everyday,33.45,14.26,2019-09-12
+P00473,Everyday Storage 0473,Kitchen,Storage,Everyday,21.71,11.57,2021-09-03
+P00474,Aurora Storage 0474,Kitchen,Storage,Aurora,40.02,16.18,2020-11-26
+P00475,Aurora Storage 0475,Kitchen,Storage,Aurora,28.69,14.7,2021-03-28
+P00476,Aurora Storage 0476,Kitchen,Storage,Aurora,33.2,21.03,2019-08-14
+P00477,Everyday Storage 0477,Kitchen,Storage,Everyday,15.78,10.29,2020-02-17
+P00478,Pure Origin Storage 0478,Kitchen,Storage,Pure Origin,24.54,12.16,2021-03-09
+P00479,Pure Origin Storage 0479,Kitchen,Storage,Pure Origin,21.44,11.26,2020-12-02
+P00480,Aurora Storage 0480,Kitchen,Storage,Aurora,35.12,20.88,2019-09-16
+P00481,Aurora Shampoo 0481,Personal Care,Shampoo,Aurora,10.45,4.13,2020-03-22
+P00482,Hearth & Co Shampoo 0482,Personal Care,Shampoo,Hearth & Co,11.74,5.53,2020-08-20
+P00483,BasecampCo Shampoo 0483,Personal Care,Shampoo,BasecampCo,9.53,4.76,2019-08-25
+P00484,Hearth & Co Shampoo 0484,Personal Care,Shampoo,Hearth & Co,7.68,4.65,2020-06-05
+P00485,Aurora Shampoo 0485,Personal Care,Shampoo,Aurora,13.56,7.46,2021-10-11
+P00486,Everyday Shampoo 0486,Personal Care,Shampoo,Everyday,10.62,6.26,2021-07-11
+P00487,Pure Origin Shampoo 0487,Personal Care,Shampoo,Pure Origin,12.67,5.81,2021-08-15
+P00488,Pure Origin Shampoo 0488,Personal Care,Shampoo,Pure Origin,9.05,5.92,2021-06-22
+P00489,Pure Origin Shampoo 0489,Personal Care,Shampoo,Pure Origin,11.4,6.88,2019-10-25
+P00490,Everyday Shampoo 0490,Personal Care,Shampoo,Everyday,9.32,5.18,2019-11-01
+P00491,Pure Origin Shampoo 0491,Personal Care,Shampoo,Pure Origin,10.13,6.19,2021-04-11
+P00492,Pure Origin Shampoo 0492,Personal Care,Shampoo,Pure Origin,12.03,5.16,2020-08-10
+P00493,BasecampCo Shampoo 0493,Personal Care,Shampoo,BasecampCo,10.07,6.2,2020-05-08
+P00494,Meridian Shampoo 0494,Personal Care,Shampoo,Meridian,13.26,6.06,2020-12-09
+P00495,Meridian Shampoo 0495,Personal Care,Shampoo,Meridian,8.61,4.87,2021-03-15
+P00496,Everyday Shampoo 0496,Personal Care,Shampoo,Everyday,10.38,6.75,2020-11-19
+P00497,Pure Origin Shampoo 0497,Personal Care,Shampoo,Pure Origin,16.05,8.95,2020-08-27
+P00498,Aurora Shampoo 0498,Personal Care,Shampoo,Aurora,9.58,4.03,2019-08-17
+P00499,Hearth & Co Shampoo 0499,Personal Care,Shampoo,Hearth & Co,7.34,4.42,2020-05-07
+P00500,Pure Origin Shampoo 0500,Personal Care,Shampoo,Pure Origin,15.79,8.44,2021-07-31
+P00501,Everyday Shampoo 0501,Personal Care,Shampoo,Everyday,11.11,5.61,2020-06-04
+P00502,Aurora Shampoo 0502,Personal Care,Shampoo,Aurora,8.87,4.03,2020-10-11
+P00503,Aurora Shampoo 0503,Personal Care,Shampoo,Aurora,8.57,4.81,2021-01-27
+P00504,BasecampCo Shampoo 0504,Personal Care,Shampoo,BasecampCo,13.24,8.25,2019-07-23
+P00505,Pure Origin Shampoo 0505,Personal Care,Shampoo,Pure Origin,8.6,3.71,2021-03-14
+P00506,Meridian Shampoo 0506,Personal Care,Shampoo,Meridian,7.46,3.83,2020-03-28
+P00507,Hearth & Co Shampoo 0507,Personal Care,Shampoo,Hearth & Co,13.45,8.77,2019-09-07
+P00508,Meridian Shampoo 0508,Personal Care,Shampoo,Meridian,12.15,5.93,2019-08-12
+P00509,Pure Origin Shampoo 0509,Personal Care,Shampoo,Pure Origin,13.34,7.51,2019-10-02
+P00510,Aurora Shampoo 0510,Personal Care,Shampoo,Aurora,9.99,6.42,2021-12-02
+P00511,Everyday Shampoo 0511,Personal Care,Shampoo,Everyday,12.68,8.29,2020-02-29
+P00512,Meridian Shampoo 0512,Personal Care,Shampoo,Meridian,8.98,5.49,2021-05-06
+P00513,Pure Origin Shampoo 0513,Personal Care,Shampoo,Pure Origin,10.47,5.13,2020-02-16
+P00514,Hearth & Co Shampoo 0514,Personal Care,Shampoo,Hearth & Co,12.03,6.95,2019-11-09
+P00515,Everyday Shampoo 0515,Personal Care,Shampoo,Everyday,12.26,7.46,2020-04-28
+P00516,BasecampCo Shampoo 0516,Personal Care,Shampoo,BasecampCo,15.3,9.91,2019-10-13
+P00517,Pure Origin Shampoo 0517,Personal Care,Shampoo,Pure Origin,14.18,5.45,2021-08-19
+P00518,Meridian Shampoo 0518,Personal Care,Shampoo,Meridian,9.26,4.47,2021-09-07
+P00519,Everyday Shampoo 0519,Personal Care,Shampoo,Everyday,10.16,5.6,2019-11-10
+P00520,Pure Origin Shampoo 0520,Personal Care,Shampoo,Pure Origin,14.09,9.05,2021-04-16
+P00521,Hearth & Co Shampoo 0521,Personal Care,Shampoo,Hearth & Co,16.33,10.41,2020-04-08
+P00522,BasecampCo Shampoo 0522,Personal Care,Shampoo,BasecampCo,13.48,8.85,2020-11-28
+P00523,Aurora Shampoo 0523,Personal Care,Shampoo,Aurora,10.77,4.16,2020-04-19
+P00524,BasecampCo Shampoo 0524,Personal Care,Shampoo,BasecampCo,12.7,5.7,2019-10-01
+P00525,Everyday Shampoo 0525,Personal Care,Shampoo,Everyday,16.04,9.87,2021-09-29
+P00526,BasecampCo Shampoo 0526,Personal Care,Shampoo,BasecampCo,16.9,8.79,2020-01-26
+P00527,Everyday Shampoo 0527,Personal Care,Shampoo,Everyday,10.42,4.2,2019-11-04
+P00528,BasecampCo Shampoo 0528,Personal Care,Shampoo,BasecampCo,9.42,4.48,2019-09-26
+P00529,Aurora Shampoo 0529,Personal Care,Shampoo,Aurora,12.19,4.73,2019-08-04
+P00530,Aurora Shampoo 0530,Personal Care,Shampoo,Aurora,10.32,4.29,2020-12-03
+P00531,Meridian Shampoo 0531,Personal Care,Shampoo,Meridian,12.03,6.74,2019-08-11
+P00532,Everyday Shampoo 0532,Personal Care,Shampoo,Everyday,9.64,6.07,2021-02-21
+P00533,Pure Origin Shampoo 0533,Personal Care,Shampoo,Pure Origin,13.05,6.16,2019-11-30
+P00534,Hearth & Co Shampoo 0534,Personal Care,Shampoo,Hearth & Co,13.69,6.43,2020-10-17
+P00535,Aurora Shampoo 0535,Personal Care,Shampoo,Aurora,17.4,10.21,2020-12-13
+P00536,BasecampCo Shampoo 0536,Personal Care,Shampoo,BasecampCo,16.52,10.66,2021-05-28
+P00537,Aurora Shampoo 0537,Personal Care,Shampoo,Aurora,12.74,5.92,2020-12-03
+P00538,Everyday Shampoo 0538,Personal Care,Shampoo,Everyday,9.64,5.77,2020-04-03
+P00539,BasecampCo Shampoo 0539,Personal Care,Shampoo,BasecampCo,14.91,6.65,2019-12-17
+P00540,Aurora Shampoo 0540,Personal Care,Shampoo,Aurora,10.23,5.56,2021-08-22
+P00541,BasecampCo Conditioner 0541,Personal Care,Conditioner,BasecampCo,8.41,5.33,2021-03-08
+P00542,Aurora Conditioner 0542,Personal Care,Conditioner,Aurora,11.13,4.64,2020-09-30
+P00543,Pure Origin Conditioner 0543,Personal Care,Conditioner,Pure Origin,8.55,4.06,2020-10-04
+P00544,Aurora Conditioner 0544,Personal Care,Conditioner,Aurora,19.0,9.57,2020-09-03
+P00545,Pure Origin Conditioner 0545,Personal Care,Conditioner,Pure Origin,15.56,8.24,2019-12-14
+P00546,Aurora Conditioner 0546,Personal Care,Conditioner,Aurora,16.6,6.64,2020-07-10
+P00547,Everyday Conditioner 0547,Personal Care,Conditioner,Everyday,10.57,4.7,2019-07-21
+P00548,Aurora Conditioner 0548,Personal Care,Conditioner,Aurora,11.38,4.83,2020-12-11
+P00549,Pure Origin Conditioner 0549,Personal Care,Conditioner,Pure Origin,12.33,6.9,2020-05-22
+P00550,Hearth & Co Conditioner 0550,Personal Care,Conditioner,Hearth & Co,10.56,6.01,2021-03-09
+P00551,BasecampCo Conditioner 0551,Personal Care,Conditioner,BasecampCo,11.79,7.36,2021-05-11
+P00552,Pure Origin Conditioner 0552,Personal Care,Conditioner,Pure Origin,13.01,6.87,2019-11-19
+P00553,BasecampCo Conditioner 0553,Personal Care,Conditioner,BasecampCo,9.8,4.2,2020-09-05
+P00554,Meridian Conditioner 0554,Personal Care,Conditioner,Meridian,11.55,7.62,2019-09-02
+P00555,Meridian Conditioner 0555,Personal Care,Conditioner,Meridian,16.05,7.04,2020-03-04
+P00556,Everyday Conditioner 0556,Personal Care,Conditioner,Everyday,12.18,5.45,2021-02-01
+P00557,Everyday Conditioner 0557,Personal Care,Conditioner,Everyday,7.54,4.34,2021-08-15
+P00558,Pure Origin Conditioner 0558,Personal Care,Conditioner,Pure Origin,9.3,3.98,2020-01-12
+P00559,Aurora Conditioner 0559,Personal Care,Conditioner,Aurora,9.86,4.22,2019-11-02
+P00560,Everyday Conditioner 0560,Personal Care,Conditioner,Everyday,10.46,4.17,2021-09-29
+P00561,BasecampCo Conditioner 0561,Personal Care,Conditioner,BasecampCo,12.31,8.02,2019-08-28
+P00562,Pure Origin Conditioner 0562,Personal Care,Conditioner,Pure Origin,9.38,3.62,2019-07-25
+P00563,Everyday Conditioner 0563,Personal Care,Conditioner,Everyday,17.32,10.36,2019-12-07
+P00564,Hearth & Co Conditioner 0564,Personal Care,Conditioner,Hearth & Co,11.13,6.73,2019-08-03
+P00565,Everyday Conditioner 0565,Personal Care,Conditioner,Everyday,13.29,8.3,2020-03-27
+P00566,Aurora Conditioner 0566,Personal Care,Conditioner,Aurora,9.45,4.53,2021-01-16
+P00567,Meridian Conditioner 0567,Personal Care,Conditioner,Meridian,7.01,3.22,2021-07-16
+P00568,Aurora Conditioner 0568,Personal Care,Conditioner,Aurora,13.23,7.29,2021-05-10
+P00569,Pure Origin Conditioner 0569,Personal Care,Conditioner,Pure Origin,14.36,9.26,2019-12-25
+P00570,BasecampCo Conditioner 0570,Personal Care,Conditioner,BasecampCo,15.07,6.33,2019-10-31
+P00571,Pure Origin Conditioner 0571,Personal Care,Conditioner,Pure Origin,11.46,6.82,2019-07-31
+P00572,Aurora Conditioner 0572,Personal Care,Conditioner,Aurora,12.34,6.99,2019-12-27
+P00573,Hearth & Co Conditioner 0573,Personal Care,Conditioner,Hearth & Co,9.57,5.59,2019-09-15
+P00574,Hearth & Co Conditioner 0574,Personal Care,Conditioner,Hearth & Co,7.91,5.09,2021-04-14
+P00575,Pure Origin Conditioner 0575,Personal Care,Conditioner,Pure Origin,12.0,6.42,2020-08-20
+P00576,Aurora Conditioner 0576,Personal Care,Conditioner,Aurora,13.36,8.5,2021-10-16
+P00577,Aurora Conditioner 0577,Personal Care,Conditioner,Aurora,13.25,5.75,2021-04-01
+P00578,Hearth & Co Conditioner 0578,Personal Care,Conditioner,Hearth & Co,14.6,6.54,2019-11-27
+P00579,Aurora Conditioner 0579,Personal Care,Conditioner,Aurora,15.06,8.5,2021-01-30
+P00580,Meridian Conditioner 0580,Personal Care,Conditioner,Meridian,14.41,8.2,2021-03-29
+P00581,Aurora Conditioner 0581,Personal Care,Conditioner,Aurora,14.28,6.14,2019-08-09
+P00582,Meridian Conditioner 0582,Personal Care,Conditioner,Meridian,12.59,7.92,2020-02-28
+P00583,Pure Origin Conditioner 0583,Personal Care,Conditioner,Pure Origin,10.27,4.71,2021-09-09
+P00584,Aurora Conditioner 0584,Personal Care,Conditioner,Aurora,7.21,4.31,2020-07-31
+P00585,BasecampCo Conditioner 0585,Personal Care,Conditioner,BasecampCo,12.47,7.8,2021-04-02
+P00586,Pure Origin Conditioner 0586,Personal Care,Conditioner,Pure Origin,16.73,7.15,2020-06-02
+P00587,Pure Origin Conditioner 0587,Personal Care,Conditioner,Pure Origin,13.4,6.36,2020-07-01
+P00588,Pure Origin Conditioner 0588,Personal Care,Conditioner,Pure Origin,19.4,11.7,2020-01-05
+P00589,Everyday Conditioner 0589,Personal Care,Conditioner,Everyday,14.27,8.77,2020-01-21
+P00590,BasecampCo Conditioner 0590,Personal Care,Conditioner,BasecampCo,7.31,3.06,2020-03-25
+P00591,BasecampCo Conditioner 0591,Personal Care,Conditioner,BasecampCo,15.91,6.09,2020-12-06
+P00592,Meridian Conditioner 0592,Personal Care,Conditioner,Meridian,9.76,6.3,2021-05-27
+P00593,Everyday Conditioner 0593,Personal Care,Conditioner,Everyday,12.04,6.33,2021-05-31
+P00594,Pure Origin Conditioner 0594,Personal Care,Conditioner,Pure Origin,11.15,6.6,2021-08-31
+P00595,Aurora Conditioner 0595,Personal Care,Conditioner,Aurora,12.25,7.11,2021-07-09
+P00596,Aurora Conditioner 0596,Personal Care,Conditioner,Aurora,18.64,12.07,2021-11-26
+P00597,BasecampCo Conditioner 0597,Personal Care,Conditioner,BasecampCo,16.77,6.45,2021-11-16
+P00598,Hearth & Co Conditioner 0598,Personal Care,Conditioner,Hearth & Co,8.87,4.65,2019-12-20
+P00599,Meridian Conditioner 0599,Personal Care,Conditioner,Meridian,13.91,8.88,2021-04-07
+P00600,Meridian Conditioner 0600,Personal Care,Conditioner,Meridian,10.51,4.62,2020-08-10
+P00601,Hearth & Co Skin Care 0601,Personal Care,Skin Care,Hearth & Co,40.3,16.95,2019-08-08
+P00602,Pure Origin Skin Care 0602,Personal Care,Skin Care,Pure Origin,43.74,22.53,2020-08-07
+P00603,Everyday Skin Care 0603,Personal Care,Skin Care,Everyday,26.88,12.67,2021-08-31
+P00604,Hearth & Co Skin Care 0604,Personal Care,Skin Care,Hearth & Co,38.13,25.01,2020-04-03
+P00605,Meridian Skin Care 0605,Personal Care,Skin Care,Meridian,39.22,21.95,2019-09-04
+P00606,BasecampCo Skin Care 0606,Personal Care,Skin Care,BasecampCo,36.44,17.76,2021-07-14
+P00607,Everyday Skin Care 0607,Personal Care,Skin Care,Everyday,40.06,17.59,2019-11-11
+P00608,BasecampCo Skin Care 0608,Personal Care,Skin Care,BasecampCo,29.53,15.2,2021-02-10
+P00609,BasecampCo Skin Care 0609,Personal Care,Skin Care,BasecampCo,33.43,19.0,2020-06-04
+P00610,Meridian Skin Care 0610,Personal Care,Skin Care,Meridian,30.3,12.16,2019-09-21
+P00611,Hearth & Co Skin Care 0611,Personal Care,Skin Care,Hearth & Co,31.28,16.97,2020-11-03
+P00612,BasecampCo Skin Care 0612,Personal Care,Skin Care,BasecampCo,30.57,12.18,2020-10-25
+P00613,Meridian Skin Care 0613,Personal Care,Skin Care,Meridian,18.1,7.66,2020-11-03
+P00614,Pure Origin Skin Care 0614,Personal Care,Skin Care,Pure Origin,29.18,11.09,2020-08-12
+P00615,Hearth & Co Skin Care 0615,Personal Care,Skin Care,Hearth & Co,39.71,21.35,2021-01-14
+P00616,Pure Origin Skin Care 0616,Personal Care,Skin Care,Pure Origin,21.93,12.38,2020-06-13
+P00617,BasecampCo Skin Care 0617,Personal Care,Skin Care,BasecampCo,26.64,12.05,2020-07-18
+P00618,Meridian Skin Care 0618,Personal Care,Skin Care,Meridian,14.27,7.73,2019-10-30
+P00619,Pure Origin Skin Care 0619,Personal Care,Skin Care,Pure Origin,32.38,15.03,2020-08-18
+P00620,BasecampCo Skin Care 0620,Personal Care,Skin Care,BasecampCo,30.25,16.17,2021-07-28
+P00621,Aurora Skin Care 0621,Personal Care,Skin Care,Aurora,36.72,21.11,2020-07-07
+P00622,Meridian Skin Care 0622,Personal Care,Skin Care,Meridian,42.91,23.93,2020-04-12
+P00623,Meridian Skin Care 0623,Personal Care,Skin Care,Meridian,23.82,14.9,2019-11-10
+P00624,Pure Origin Skin Care 0624,Personal Care,Skin Care,Pure Origin,24.6,11.71,2020-01-26
+P00625,Meridian Skin Care 0625,Personal Care,Skin Care,Meridian,33.44,13.77,2020-10-28
+P00626,Hearth & Co Skin Care 0626,Personal Care,Skin Care,Hearth & Co,25.84,16.1,2020-05-26
+P00627,Meridian Skin Care 0627,Personal Care,Skin Care,Meridian,34.21,13.24,2020-12-31
+P00628,Aurora Skin Care 0628,Personal Care,Skin Care,Aurora,19.19,12.43,2020-02-26
+P00629,BasecampCo Skin Care 0629,Personal Care,Skin Care,BasecampCo,27.05,12.07,2020-10-08
+P00630,Aurora Skin Care 0630,Personal Care,Skin Care,Aurora,22.09,8.5,2021-05-17
+P00631,BasecampCo Skin Care 0631,Personal Care,Skin Care,BasecampCo,19.62,7.66,2021-11-10
+P00632,Meridian Skin Care 0632,Personal Care,Skin Care,Meridian,29.72,16.34,2019-09-13
+P00633,Aurora Skin Care 0633,Personal Care,Skin Care,Aurora,21.72,12.97,2021-06-03
+P00634,Everyday Skin Care 0634,Personal Care,Skin Care,Everyday,24.6,14.97,2020-12-25
+P00635,Meridian Skin Care 0635,Personal Care,Skin Care,Meridian,25.04,12.58,2021-01-27
+P00636,Meridian Skin Care 0636,Personal Care,Skin Care,Meridian,13.89,8.21,2019-12-14
+P00637,Meridian Skin Care 0637,Personal Care,Skin Care,Meridian,33.29,19.06,2019-07-19
+P00638,Hearth & Co Skin Care 0638,Personal Care,Skin Care,Hearth & Co,30.4,14.47,2020-09-12
+P00639,Meridian Skin Care 0639,Personal Care,Skin Care,Meridian,29.42,15.39,2021-06-27
+P00640,Hearth & Co Skin Care 0640,Personal Care,Skin Care,Hearth & Co,25.79,15.45,2019-10-05
+P00641,Pure Origin Skin Care 0641,Personal Care,Skin Care,Pure Origin,39.57,25.94,2019-12-01
+P00642,Aurora Skin Care 0642,Personal Care,Skin Care,Aurora,30.34,12.2,2020-03-20
+P00643,Everyday Skin Care 0643,Personal Care,Skin Care,Everyday,21.49,12.23,2020-08-30
+P00644,Meridian Skin Care 0644,Personal Care,Skin Care,Meridian,30.91,18.63,2021-01-15
+P00645,Aurora Skin Care 0645,Personal Care,Skin Care,Aurora,37.39,14.77,2020-05-09
+P00646,Meridian Skin Care 0646,Personal Care,Skin Care,Meridian,27.33,13.51,2020-06-04
+P00647,BasecampCo Skin Care 0647,Personal Care,Skin Care,BasecampCo,27.67,16.42,2021-01-10
+P00648,Meridian Skin Care 0648,Personal Care,Skin Care,Meridian,31.52,17.63,2019-08-14
+P00649,Hearth & Co Skin Care 0649,Personal Care,Skin Care,Hearth & Co,34.0,17.69,2020-08-11
+P00650,Everyday Skin Care 0650,Personal Care,Skin Care,Everyday,31.51,20.7,2021-04-17
+P00651,Aurora Skin Care 0651,Personal Care,Skin Care,Aurora,25.84,15.82,2019-07-31
+P00652,BasecampCo Skin Care 0652,Personal Care,Skin Care,BasecampCo,33.19,17.18,2020-12-08
+P00653,Meridian Skin Care 0653,Personal Care,Skin Care,Meridian,26.68,13.92,2021-06-08
+P00654,Everyday Skin Care 0654,Personal Care,Skin Care,Everyday,26.32,12.17,2020-08-04
+P00655,Aurora Skin Care 0655,Personal Care,Skin Care,Aurora,38.11,23.01,2020-06-23
+P00656,Meridian Skin Care 0656,Personal Care,Skin Care,Meridian,25.96,15.26,2021-08-30
+P00657,BasecampCo Skin Care 0657,Personal Care,Skin Care,BasecampCo,22.89,14.88,2021-03-01
+P00658,Meridian Skin Care 0658,Personal Care,Skin Care,Meridian,32.14,21.15,2019-09-03
+P00659,Everyday Skin Care 0659,Personal Care,Skin Care,Everyday,22.3,12.88,2020-12-13
+P00660,Pure Origin Skin Care 0660,Personal Care,Skin Care,Pure Origin,37.34,17.52,2020-07-04
+P00661,Pure Origin Oral Care 0661,Personal Care,Oral Care,Pure Origin,9.24,5.18,2021-09-12
+P00662,Meridian Oral Care 0662,Personal Care,Oral Care,Meridian,11.65,5.49,2021-02-01
+P00663,Meridian Oral Care 0663,Personal Care,Oral Care,Meridian,9.05,5.17,2021-05-25
+P00664,Aurora Oral Care 0664,Personal Care,Oral Care,Aurora,7.0,3.7,2021-01-13
+P00665,Pure Origin Oral Care 0665,Personal Care,Oral Care,Pure Origin,4.44,2.53,2021-08-11
+P00666,Hearth & Co Oral Care 0666,Personal Care,Oral Care,Hearth & Co,7.15,4.52,2021-08-05
+P00667,BasecampCo Oral Care 0667,Personal Care,Oral Care,BasecampCo,11.94,5.95,2020-01-13
+P00668,Aurora Oral Care 0668,Personal Care,Oral Care,Aurora,7.96,5.05,2021-07-28
+P00669,Meridian Oral Care 0669,Personal Care,Oral Care,Meridian,11.18,5.46,2020-07-17
+P00670,Everyday Oral Care 0670,Personal Care,Oral Care,Everyday,11.77,5.98,2021-06-04
+P00671,Hearth & Co Oral Care 0671,Personal Care,Oral Care,Hearth & Co,5.92,2.77,2021-04-16
+P00672,BasecampCo Oral Care 0672,Personal Care,Oral Care,BasecampCo,8.06,3.68,2021-06-13
+P00673,BasecampCo Oral Care 0673,Personal Care,Oral Care,BasecampCo,8.65,5.53,2021-04-18
+P00674,Everyday Oral Care 0674,Personal Care,Oral Care,Everyday,12.85,7.08,2021-08-14
+P00675,BasecampCo Oral Care 0675,Personal Care,Oral Care,BasecampCo,13.29,5.21,2020-10-28
+P00676,Hearth & Co Oral Care 0676,Personal Care,Oral Care,Hearth & Co,7.46,4.78,2019-10-10
+P00677,Meridian Oral Care 0677,Personal Care,Oral Care,Meridian,10.56,5.09,2020-04-23
+P00678,Pure Origin Oral Care 0678,Personal Care,Oral Care,Pure Origin,9.74,4.79,2020-08-19
+P00679,Aurora Oral Care 0679,Personal Care,Oral Care,Aurora,6.79,3.08,2021-05-04
+P00680,Hearth & Co Oral Care 0680,Personal Care,Oral Care,Hearth & Co,11.79,4.68,2021-01-26
+P00681,BasecampCo Oral Care 0681,Personal Care,Oral Care,BasecampCo,13.71,6.0,2019-10-15
+P00682,BasecampCo Oral Care 0682,Personal Care,Oral Care,BasecampCo,6.88,3.11,2021-01-08
+P00683,BasecampCo Oral Care 0683,Personal Care,Oral Care,BasecampCo,10.55,4.98,2020-07-31
+P00684,Everyday Oral Care 0684,Personal Care,Oral Care,Everyday,7.53,2.97,2021-10-13
+P00685,Hearth & Co Oral Care 0685,Personal Care,Oral Care,Hearth & Co,11.68,5.48,2021-06-14
+P00686,Hearth & Co Oral Care 0686,Personal Care,Oral Care,Hearth & Co,11.79,5.66,2021-03-08
+P00687,Pure Origin Oral Care 0687,Personal Care,Oral Care,Pure Origin,8.2,3.62,2020-09-09
+P00688,Meridian Oral Care 0688,Personal Care,Oral Care,Meridian,8.55,3.9,2021-06-24
+P00689,Hearth & Co Oral Care 0689,Personal Care,Oral Care,Hearth & Co,13.38,8.64,2021-01-24
+P00690,Everyday Oral Care 0690,Personal Care,Oral Care,Everyday,8.51,3.42,2020-09-19
+P00691,BasecampCo Oral Care 0691,Personal Care,Oral Care,BasecampCo,11.68,5.42,2020-08-14
+P00692,Hearth & Co Oral Care 0692,Personal Care,Oral Care,Hearth & Co,5.77,2.7,2021-08-19
+P00693,Hearth & Co Oral Care 0693,Personal Care,Oral Care,Hearth & Co,6.16,3.82,2020-07-07
+P00694,Meridian Oral Care 0694,Personal Care,Oral Care,Meridian,11.64,5.97,2019-09-05
+P00695,Aurora Oral Care 0695,Personal Care,Oral Care,Aurora,9.46,3.72,2021-06-17
+P00696,BasecampCo Oral Care 0696,Personal Care,Oral Care,BasecampCo,8.24,4.72,2021-11-28
+P00697,Hearth & Co Oral Care 0697,Personal Care,Oral Care,Hearth & Co,6.73,2.56,2020-02-24
+P00698,Meridian Oral Care 0698,Personal Care,Oral Care,Meridian,9.34,3.96,2021-07-14
+P00699,Hearth & Co Oral Care 0699,Personal Care,Oral Care,Hearth & Co,6.32,3.59,2021-11-08
+P00700,Pure Origin Oral Care 0700,Personal Care,Oral Care,Pure Origin,8.46,4.94,2021-08-14
+P00701,BasecampCo Oral Care 0701,Personal Care,Oral Care,BasecampCo,10.4,6.5,2019-10-02
+P00702,Aurora Oral Care 0702,Personal Care,Oral Care,Aurora,8.2,5.39,2020-08-25
+P00703,Everyday Oral Care 0703,Personal Care,Oral Care,Everyday,5.91,3.75,2020-07-17
+P00704,Meridian Oral Care 0704,Personal Care,Oral Care,Meridian,5.76,2.44,2020-02-21
+P00705,Hearth & Co Oral Care 0705,Personal Care,Oral Care,Hearth & Co,7.8,4.43,2020-04-11
+P00706,Hearth & Co Oral Care 0706,Personal Care,Oral Care,Hearth & Co,4.98,2.14,2019-11-22
+P00707,Hearth & Co Oral Care 0707,Personal Care,Oral Care,Hearth & Co,10.64,6.97,2019-07-24
+P00708,Meridian Oral Care 0708,Personal Care,Oral Care,Meridian,7.3,4.3,2021-05-13
+P00709,Hearth & Co Oral Care 0709,Personal Care,Oral Care,Hearth & Co,7.44,4.85,2019-11-06
+P00710,Meridian Oral Care 0710,Personal Care,Oral Care,Meridian,7.95,4.45,2020-02-01
+P00711,BasecampCo Oral Care 0711,Personal Care,Oral Care,BasecampCo,7.17,3.07,2019-12-05
+P00712,Aurora Oral Care 0712,Personal Care,Oral Care,Aurora,12.16,6.7,2020-10-29
+P00713,Everyday Oral Care 0713,Personal Care,Oral Care,Everyday,7.37,4.0,2021-02-27
+P00714,Pure Origin Oral Care 0714,Personal Care,Oral Care,Pure Origin,6.41,3.21,2021-03-29
+P00715,Aurora Oral Care 0715,Personal Care,Oral Care,Aurora,11.37,4.45,2020-10-13
+P00716,Aurora Oral Care 0716,Personal Care,Oral Care,Aurora,7.29,3.38,2021-11-02
+P00717,Everyday Oral Care 0717,Personal Care,Oral Care,Everyday,12.67,4.88,2020-10-31
+P00718,Meridian Oral Care 0718,Personal Care,Oral Care,Meridian,10.45,4.77,2019-11-09
+P00719,Everyday Oral Care 0719,Personal Care,Oral Care,Everyday,7.83,4.78,2019-09-11
+P00720,Aurora Oral Care 0720,Personal Care,Oral Care,Aurora,8.95,3.55,2021-11-29
+P00721,Meridian Candles 0721,Home,Candles,Meridian,14.27,6.61,2020-11-30
+P00722,BasecampCo Candles 0722,Home,Candles,BasecampCo,13.91,7.96,2021-08-27
+P00723,Meridian Candles 0723,Home,Candles,Meridian,24.43,9.95,2021-11-01
+P00724,Pure Origin Candles 0724,Home,Candles,Pure Origin,16.91,7.26,2019-12-18
+P00725,Meridian Candles 0725,Home,Candles,Meridian,17.72,9.95,2020-06-25
+P00726,Everyday Candles 0726,Home,Candles,Everyday,16.4,6.34,2020-07-15
+P00727,Everyday Candles 0727,Home,Candles,Everyday,19.13,7.41,2020-05-29
+P00728,Aurora Candles 0728,Home,Candles,Aurora,17.26,7.69,2020-11-04
+P00729,Everyday Candles 0729,Home,Candles,Everyday,18.87,11.74,2021-08-25
+P00730,BasecampCo Candles 0730,Home,Candles,BasecampCo,18.89,9.85,2019-09-09
+P00731,BasecampCo Candles 0731,Home,Candles,BasecampCo,26.07,15.87,2021-10-29
+P00732,Pure Origin Candles 0732,Home,Candles,Pure Origin,16.6,10.73,2021-10-22
+P00733,Meridian Candles 0733,Home,Candles,Meridian,18.29,11.29,2019-07-23
+P00734,Meridian Candles 0734,Home,Candles,Meridian,19.39,9.71,2021-08-24
+P00735,Hearth & Co Candles 0735,Home,Candles,Hearth & Co,14.9,8.17,2021-11-25
+P00736,Everyday Candles 0736,Home,Candles,Everyday,21.29,9.75,2021-02-10
+P00737,Aurora Candles 0737,Home,Candles,Aurora,18.3,8.2,2021-05-23
+P00738,Aurora Candles 0738,Home,Candles,Aurora,16.32,9.9,2020-10-21
+P00739,Meridian Candles 0739,Home,Candles,Meridian,15.51,7.87,2021-03-06
+P00740,Aurora Candles 0740,Home,Candles,Aurora,18.42,8.67,2021-09-16
+P00741,Pure Origin Candles 0741,Home,Candles,Pure Origin,19.87,13.03,2020-04-26
+P00742,Pure Origin Candles 0742,Home,Candles,Pure Origin,20.89,8.39,2019-10-06
+P00743,Hearth & Co Candles 0743,Home,Candles,Hearth & Co,22.53,12.79,2021-09-14
+P00744,Pure Origin Candles 0744,Home,Candles,Pure Origin,17.43,8.32,2021-01-09
+P00745,Everyday Candles 0745,Home,Candles,Everyday,26.33,12.03,2020-06-18
+P00746,Everyday Candles 0746,Home,Candles,Everyday,19.43,10.08,2020-11-03
+P00747,BasecampCo Candles 0747,Home,Candles,BasecampCo,24.83,13.86,2019-12-29
+P00748,Aurora Candles 0748,Home,Candles,Aurora,17.48,7.26,2020-11-25
+P00749,Aurora Candles 0749,Home,Candles,Aurora,25.05,9.86,2020-07-19
+P00750,Aurora Candles 0750,Home,Candles,Aurora,19.28,9.73,2021-02-16
+P00751,Pure Origin Candles 0751,Home,Candles,Pure Origin,15.87,8.26,2021-10-25
+P00752,Aurora Candles 0752,Home,Candles,Aurora,17.18,8.55,2019-09-03
+P00753,BasecampCo Candles 0753,Home,Candles,BasecampCo,20.13,12.04,2020-08-18
+P00754,Everyday Candles 0754,Home,Candles,Everyday,12.64,8.04,2020-02-01
+P00755,Pure Origin Candles 0755,Home,Candles,Pure Origin,20.1,9.85,2020-04-14
+P00756,Meridian Candles 0756,Home,Candles,Meridian,11.65,5.99,2019-10-02
+P00757,Hearth & Co Candles 0757,Home,Candles,Hearth & Co,19.92,9.84,2021-04-11
+P00758,Meridian Candles 0758,Home,Candles,Meridian,15.48,8.78,2021-01-21
+P00759,Pure Origin Candles 0759,Home,Candles,Pure Origin,14.01,6.92,2020-07-20
+P00760,BasecampCo Candles 0760,Home,Candles,BasecampCo,16.49,10.04,2021-03-17
+P00761,Pure Origin Candles 0761,Home,Candles,Pure Origin,26.08,14.49,2020-04-24
+P00762,BasecampCo Candles 0762,Home,Candles,BasecampCo,28.94,13.94,2019-10-19
+P00763,BasecampCo Candles 0763,Home,Candles,BasecampCo,17.39,7.51,2020-08-04
+P00764,Aurora Candles 0764,Home,Candles,Aurora,27.18,17.24,2019-07-25
+P00765,Meridian Candles 0765,Home,Candles,Meridian,20.56,11.82,2021-08-21
+P00766,Pure Origin Candles 0766,Home,Candles,Pure Origin,29.29,18.35,2021-01-06
+P00767,Pure Origin Candles 0767,Home,Candles,Pure Origin,19.56,10.87,2020-07-30
+P00768,Aurora Candles 0768,Home,Candles,Aurora,22.89,13.76,2021-05-30
+P00769,Pure Origin Candles 0769,Home,Candles,Pure Origin,14.85,6.22,2020-10-20
+P00770,Pure Origin Candles 0770,Home,Candles,Pure Origin,26.12,13.03,2021-04-05
+P00771,Pure Origin Candles 0771,Home,Candles,Pure Origin,23.79,10.37,2019-09-18
+P00772,Hearth & Co Candles 0772,Home,Candles,Hearth & Co,25.8,16.1,2021-03-07
+P00773,Aurora Candles 0773,Home,Candles,Aurora,28.72,12.04,2021-01-20
+P00774,BasecampCo Candles 0774,Home,Candles,BasecampCo,17.84,7.23,2021-03-20
+P00775,Everyday Candles 0775,Home,Candles,Everyday,21.62,9.98,2020-04-01
+P00776,BasecampCo Candles 0776,Home,Candles,BasecampCo,12.18,4.81,2020-07-14
+P00777,Aurora Candles 0777,Home,Candles,Aurora,15.51,9.77,2020-07-01
+P00778,Aurora Candles 0778,Home,Candles,Aurora,14.25,9.06,2021-03-22
+P00779,Pure Origin Candles 0779,Home,Candles,Pure Origin,23.72,15.13,2020-10-01
+P00780,Everyday Candles 0780,Home,Candles,Everyday,22.42,14.0,2019-09-22
+P00781,Meridian Bedding 0781,Home,Bedding,Meridian,84.71,55.23,2021-11-16
+P00782,Hearth & Co Bedding 0782,Home,Bedding,Hearth & Co,80.23,52.18,2021-05-25
+P00783,Everyday Bedding 0783,Home,Bedding,Everyday,127.81,52.41,2021-06-25
+P00784,Pure Origin Bedding 0784,Home,Bedding,Pure Origin,95.74,56.87,2020-10-29
+P00785,Pure Origin Bedding 0785,Home,Bedding,Pure Origin,67.65,35.01,2020-09-21
+P00786,Hearth & Co Bedding 0786,Home,Bedding,Hearth & Co,118.97,47.38,2020-06-21
+P00787,Hearth & Co Bedding 0787,Home,Bedding,Hearth & Co,118.81,73.08,2021-02-16
+P00788,Aurora Bedding 0788,Home,Bedding,Aurora,96.19,54.73,2019-11-11
+P00789,Aurora Bedding 0789,Home,Bedding,Aurora,44.15,23.24,2020-03-25
+P00790,Pure Origin Bedding 0790,Home,Bedding,Pure Origin,61.47,25.3,2021-08-02
+P00791,Meridian Bedding 0791,Home,Bedding,Meridian,86.84,39.86,2020-07-13
+P00792,Everyday Bedding 0792,Home,Bedding,Everyday,71.16,44.37,2020-12-29
+P00793,Everyday Bedding 0793,Home,Bedding,Everyday,51.46,26.36,2021-01-31
+P00794,BasecampCo Bedding 0794,Home,Bedding,BasecampCo,79.81,33.32,2019-12-15
+P00795,BasecampCo Bedding 0795,Home,Bedding,BasecampCo,64.26,26.66,2020-07-14
+P00796,Meridian Bedding 0796,Home,Bedding,Meridian,82.77,41.69,2020-06-20
+P00797,Aurora Bedding 0797,Home,Bedding,Aurora,82.96,48.97,2020-11-09
+P00798,Everyday Bedding 0798,Home,Bedding,Everyday,112.18,43.48,2020-05-13
+P00799,BasecampCo Bedding 0799,Home,Bedding,BasecampCo,61.91,39.27,2020-02-23
+P00800,Hearth & Co Bedding 0800,Home,Bedding,Hearth & Co,101.48,47.3,2020-02-15
+P00801,Pure Origin Bedding 0801,Home,Bedding,Pure Origin,61.01,38.23,2021-10-10
+P00802,Aurora Bedding 0802,Home,Bedding,Aurora,100.78,57.6,2019-12-11
+P00803,Meridian Bedding 0803,Home,Bedding,Meridian,87.85,50.25,2020-01-22
+P00804,BasecampCo Bedding 0804,Home,Bedding,BasecampCo,86.1,38.49,2019-09-15
+P00805,BasecampCo Bedding 0805,Home,Bedding,BasecampCo,80.18,52.48,2021-01-06
+P00806,BasecampCo Bedding 0806,Home,Bedding,BasecampCo,65.11,27.17,2020-08-14
+P00807,Meridian Bedding 0807,Home,Bedding,Meridian,85.3,45.69,2019-10-17
+P00808,Everyday Bedding 0808,Home,Bedding,Everyday,88.51,43.17,2019-12-05
+P00809,Everyday Bedding 0809,Home,Bedding,Everyday,104.7,41.56,2020-03-06
+P00810,Pure Origin Bedding 0810,Home,Bedding,Pure Origin,84.67,38.44,2020-08-01
+P00811,Aurora Bedding 0811,Home,Bedding,Aurora,86.59,51.09,2020-01-27
+P00812,Aurora Bedding 0812,Home,Bedding,Aurora,58.46,37.07,2019-12-10
+P00813,Everyday Bedding 0813,Home,Bedding,Everyday,49.49,32.03,2019-07-18
+P00814,Hearth & Co Bedding 0814,Home,Bedding,Hearth & Co,79.68,38.71,2019-12-04
+P00815,Pure Origin Bedding 0815,Home,Bedding,Pure Origin,137.41,60.44,2020-08-18
+P00816,BasecampCo Bedding 0816,Home,Bedding,BasecampCo,73.4,38.35,2021-03-21
+P00817,BasecampCo Bedding 0817,Home,Bedding,BasecampCo,60.32,24.5,2020-06-26
+P00818,BasecampCo Bedding 0818,Home,Bedding,BasecampCo,39.1,16.21,2021-03-10
+P00819,Everyday Bedding 0819,Home,Bedding,Everyday,87.59,47.25,2020-08-07
+P00820,Hearth & Co Bedding 0820,Home,Bedding,Hearth & Co,58.87,27.72,2021-06-29
+P00821,BasecampCo Bedding 0821,Home,Bedding,BasecampCo,64.27,33.5,2021-11-22
+P00822,BasecampCo Bedding 0822,Home,Bedding,BasecampCo,80.65,32.17,2020-06-03
+P00823,Meridian Bedding 0823,Home,Bedding,Meridian,88.77,54.45,2020-11-17
+P00824,Pure Origin Bedding 0824,Home,Bedding,Pure Origin,121.36,61.04,2021-03-25
+P00825,Hearth & Co Bedding 0825,Home,Bedding,Hearth & Co,103.04,62.08,2021-01-17
+P00826,Aurora Bedding 0826,Home,Bedding,Aurora,89.99,48.26,2019-08-08
+P00827,Hearth & Co Bedding 0827,Home,Bedding,Hearth & Co,74.88,43.87,2021-08-03
+P00828,Aurora Bedding 0828,Home,Bedding,Aurora,55.6,36.47,2020-11-26
+P00829,Aurora Bedding 0829,Home,Bedding,Aurora,70.44,44.96,2019-12-20
+P00830,BasecampCo Bedding 0830,Home,Bedding,BasecampCo,95.71,54.16,2020-02-19
+P00831,Everyday Bedding 0831,Home,Bedding,Everyday,42.61,28.05,2020-12-31
+P00832,Aurora Bedding 0832,Home,Bedding,Aurora,73.57,29.74,2020-07-30
+P00833,BasecampCo Bedding 0833,Home,Bedding,BasecampCo,110.5,47.77,2021-09-17
+P00834,Everyday Bedding 0834,Home,Bedding,Everyday,94.62,58.43,2020-10-27
+P00835,BasecampCo Bedding 0835,Home,Bedding,BasecampCo,70.08,43.14,2019-12-28
+P00836,Pure Origin Bedding 0836,Home,Bedding,Pure Origin,68.87,35.48,2020-01-31
+P00837,Everyday Bedding 0837,Home,Bedding,Everyday,88.08,36.34,2021-01-14
+P00838,Hearth & Co Bedding 0838,Home,Bedding,Hearth & Co,70.64,28.43,2020-06-14
+P00839,BasecampCo Bedding 0839,Home,Bedding,BasecampCo,86.31,41.38,2021-01-15
+P00840,Pure Origin Bedding 0840,Home,Bedding,Pure Origin,115.78,45.74,2020-08-04
+P00841,Hearth & Co Cleaning 0841,Home,Cleaning,Hearth & Co,9.36,6.02,2020-12-13
+P00842,Aurora Cleaning 0842,Home,Cleaning,Aurora,8.64,4.82,2020-11-05
+P00843,Meridian Cleaning 0843,Home,Cleaning,Meridian,13.11,8.21,2020-11-03
+P00844,BasecampCo Cleaning 0844,Home,Cleaning,BasecampCo,10.94,5.58,2020-11-08
+P00845,Pure Origin Cleaning 0845,Home,Cleaning,Pure Origin,8.17,4.65,2020-04-14
+P00846,Hearth & Co Cleaning 0846,Home,Cleaning,Hearth & Co,6.05,2.64,2019-12-17
+P00847,Aurora Cleaning 0847,Home,Cleaning,Aurora,15.63,10.15,2020-09-01
+P00848,Pure Origin Cleaning 0848,Home,Cleaning,Pure Origin,16.22,6.35,2020-08-04
+P00849,Hearth & Co Cleaning 0849,Home,Cleaning,Hearth & Co,9.72,6.26,2020-08-03
+P00850,Hearth & Co Cleaning 0850,Home,Cleaning,Hearth & Co,11.45,6.41,2021-10-31
+P00851,Pure Origin Cleaning 0851,Home,Cleaning,Pure Origin,10.68,5.02,2020-08-04
+P00852,BasecampCo Cleaning 0852,Home,Cleaning,BasecampCo,11.4,4.53,2019-07-28
+P00853,Everyday Cleaning 0853,Home,Cleaning,Everyday,15.56,9.6,2020-04-13
+P00854,BasecampCo Cleaning 0854,Home,Cleaning,BasecampCo,11.47,6.0,2021-10-09
+P00855,Pure Origin Cleaning 0855,Home,Cleaning,Pure Origin,9.91,5.66,2020-07-30
+P00856,Everyday Cleaning 0856,Home,Cleaning,Everyday,11.12,5.5,2019-07-28
+P00857,Hearth & Co Cleaning 0857,Home,Cleaning,Hearth & Co,10.68,4.52,2019-11-23
+P00858,Hearth & Co Cleaning 0858,Home,Cleaning,Hearth & Co,12.29,6.44,2020-05-24
+P00859,Pure Origin Cleaning 0859,Home,Cleaning,Pure Origin,9.62,5.68,2019-09-07
+P00860,Everyday Cleaning 0860,Home,Cleaning,Everyday,8.72,4.61,2021-08-27
+P00861,Meridian Cleaning 0861,Home,Cleaning,Meridian,16.51,7.88,2021-07-25
+P00862,Aurora Cleaning 0862,Home,Cleaning,Aurora,12.41,6.98,2020-02-05
+P00863,Meridian Cleaning 0863,Home,Cleaning,Meridian,12.76,7.27,2020-09-20
+P00864,Pure Origin Cleaning 0864,Home,Cleaning,Pure Origin,17.94,7.1,2020-06-19
+P00865,Hearth & Co Cleaning 0865,Home,Cleaning,Hearth & Co,10.35,5.9,2020-07-07
+P00866,Aurora Cleaning 0866,Home,Cleaning,Aurora,9.78,4.09,2019-09-12
+P00867,Everyday Cleaning 0867,Home,Cleaning,Everyday,11.31,4.51,2019-11-25
+P00868,Meridian Cleaning 0868,Home,Cleaning,Meridian,7.98,4.19,2021-05-02
+P00869,Pure Origin Cleaning 0869,Home,Cleaning,Pure Origin,8.1,3.31,2020-04-05
+P00870,Meridian Cleaning 0870,Home,Cleaning,Meridian,7.88,3.3,2021-01-29
+P00871,BasecampCo Cleaning 0871,Home,Cleaning,BasecampCo,11.95,6.26,2019-10-06
+P00872,Aurora Cleaning 0872,Home,Cleaning,Aurora,6.87,3.94,2021-06-25
+P00873,Pure Origin Cleaning 0873,Home,Cleaning,Pure Origin,10.36,5.61,2019-11-25
+P00874,Everyday Cleaning 0874,Home,Cleaning,Everyday,9.87,3.92,2020-05-16
+P00875,Meridian Cleaning 0875,Home,Cleaning,Meridian,14.9,9.31,2020-03-01
+P00876,Meridian Cleaning 0876,Home,Cleaning,Meridian,9.27,6.01,2019-09-18
+P00877,Pure Origin Cleaning 0877,Home,Cleaning,Pure Origin,12.91,5.68,2020-08-25
+P00878,Aurora Cleaning 0878,Home,Cleaning,Aurora,12.58,5.39,2021-01-17
+P00879,BasecampCo Cleaning 0879,Home,Cleaning,BasecampCo,12.31,6.28,2021-03-22
+P00880,Pure Origin Cleaning 0880,Home,Cleaning,Pure Origin,14.81,6.5,2020-12-11
+P00881,BasecampCo Cleaning 0881,Home,Cleaning,BasecampCo,6.51,3.04,2021-04-09
+P00882,Meridian Cleaning 0882,Home,Cleaning,Meridian,11.4,5.76,2020-09-28
+P00883,Pure Origin Cleaning 0883,Home,Cleaning,Pure Origin,9.34,5.6,2020-05-28
+P00884,Hearth & Co Cleaning 0884,Home,Cleaning,Hearth & Co,9.33,5.54,2021-09-13
+P00885,Aurora Cleaning 0885,Home,Cleaning,Aurora,14.27,7.83,2021-02-21
+P00886,Hearth & Co Cleaning 0886,Home,Cleaning,Hearth & Co,8.86,5.6,2020-04-19
+P00887,BasecampCo Cleaning 0887,Home,Cleaning,BasecampCo,8.62,4.42,2020-03-05
+P00888,Everyday Cleaning 0888,Home,Cleaning,Everyday,13.93,8.49,2021-06-19
+P00889,Hearth & Co Cleaning 0889,Home,Cleaning,Hearth & Co,6.2,2.51,2021-08-16
+P00890,Hearth & Co Cleaning 0890,Home,Cleaning,Hearth & Co,14.35,9.15,2020-08-11
+P00891,Everyday Cleaning 0891,Home,Cleaning,Everyday,7.82,3.24,2020-06-22
+P00892,Hearth & Co Cleaning 0892,Home,Cleaning,Hearth & Co,16.4,6.57,2021-12-01
+P00893,Hearth & Co Cleaning 0893,Home,Cleaning,Hearth & Co,8.43,5.52,2021-10-09
+P00894,Everyday Cleaning 0894,Home,Cleaning,Everyday,11.87,7.66,2020-11-12
+P00895,Aurora Cleaning 0895,Home,Cleaning,Aurora,11.1,5.75,2020-10-04
+P00896,BasecampCo Cleaning 0896,Home,Cleaning,BasecampCo,10.56,4.79,2021-02-04
+P00897,BasecampCo Cleaning 0897,Home,Cleaning,BasecampCo,11.76,6.58,2021-10-08
+P00898,BasecampCo Cleaning 0898,Home,Cleaning,BasecampCo,10.26,4.13,2020-06-14
+P00899,BasecampCo Cleaning 0899,Home,Cleaning,BasecampCo,13.64,5.94,2020-04-26
+P00900,Pure Origin Cleaning 0900,Home,Cleaning,Pure Origin,12.09,6.19,2021-05-28
+P00901,Aurora Decor 0901,Home,Decor,Aurora,22.36,10.49,2021-01-08
+P00902,Hearth & Co Decor 0902,Home,Decor,Hearth & Co,17.75,11.52,2021-11-14
+P00903,Everyday Decor 0903,Home,Decor,Everyday,62.57,35.69,2021-09-09
+P00904,BasecampCo Decor 0904,Home,Decor,BasecampCo,19.47,7.76,2019-10-31
+P00905,Everyday Decor 0905,Home,Decor,Everyday,35.45,23.37,2020-04-24
+P00906,Everyday Decor 0906,Home,Decor,Everyday,29.8,18.38,2021-04-15
+P00907,Everyday Decor 0907,Home,Decor,Everyday,29.49,17.45,2021-11-04
+P00908,Everyday Decor 0908,Home,Decor,Everyday,27.6,12.51,2020-11-25
+P00909,Meridian Decor 0909,Home,Decor,Meridian,59.3,36.92,2019-12-31
+P00910,Everyday Decor 0910,Home,Decor,Everyday,44.39,18.54,2021-02-07
+P00911,Hearth & Co Decor 0911,Home,Decor,Hearth & Co,26.21,14.05,2021-03-07
+P00912,Pure Origin Decor 0912,Home,Decor,Pure Origin,41.31,23.13,2021-10-21
+P00913,Everyday Decor 0913,Home,Decor,Everyday,36.48,15.99,2020-07-05
+P00914,Pure Origin Decor 0914,Home,Decor,Pure Origin,57.57,30.54,2020-06-27
+P00915,Aurora Decor 0915,Home,Decor,Aurora,35.47,16.42,2021-02-02
+P00916,Everyday Decor 0916,Home,Decor,Everyday,22.38,9.53,2020-10-26
+P00917,Meridian Decor 0917,Home,Decor,Meridian,53.79,20.88,2019-12-04
+P00918,Hearth & Co Decor 0918,Home,Decor,Hearth & Co,55.1,32.74,2020-12-07
+P00919,Meridian Decor 0919,Home,Decor,Meridian,56.22,22.49,2021-01-13
+P00920,Everyday Decor 0920,Home,Decor,Everyday,42.14,17.68,2021-09-02
+P00921,Everyday Decor 0921,Home,Decor,Everyday,21.14,11.19,2020-08-17
+P00922,Hearth & Co Decor 0922,Home,Decor,Hearth & Co,25.86,13.62,2021-01-01
+P00923,Meridian Decor 0923,Home,Decor,Meridian,31.35,15.75,2020-07-03
+P00924,BasecampCo Decor 0924,Home,Decor,BasecampCo,35.29,18.06,2021-08-07
+P00925,Meridian Decor 0925,Home,Decor,Meridian,30.22,19.53,2019-08-22
+P00926,Hearth & Co Decor 0926,Home,Decor,Hearth & Co,38.82,21.68,2020-11-25
+P00927,Meridian Decor 0927,Home,Decor,Meridian,24.99,16.18,2020-08-24
+P00928,Aurora Decor 0928,Home,Decor,Aurora,28.73,14.21,2020-06-21
+P00929,Pure Origin Decor 0929,Home,Decor,Pure Origin,27.01,14.75,2021-05-21
+P00930,Everyday Decor 0930,Home,Decor,Everyday,31.42,14.6,2021-10-14
+P00931,Hearth & Co Decor 0931,Home,Decor,Hearth & Co,21.87,13.32,2020-03-05
+P00932,Aurora Decor 0932,Home,Decor,Aurora,55.35,28.67,2019-10-03
+P00933,BasecampCo Decor 0933,Home,Decor,BasecampCo,25.21,13.29,2021-02-08
+P00934,BasecampCo Decor 0934,Home,Decor,BasecampCo,27.71,12.15,2020-03-10
+P00935,BasecampCo Decor 0935,Home,Decor,BasecampCo,37.01,17.66,2021-06-12
+P00936,Aurora Decor 0936,Home,Decor,Aurora,26.7,13.48,2019-12-03
+P00937,BasecampCo Decor 0937,Home,Decor,BasecampCo,42.19,22.58,2021-07-22
+P00938,Pure Origin Decor 0938,Home,Decor,Pure Origin,41.86,18.54,2020-11-23
+P00939,Pure Origin Decor 0939,Home,Decor,Pure Origin,43.0,20.78,2021-01-26
+P00940,Pure Origin Decor 0940,Home,Decor,Pure Origin,27.08,15.2,2020-02-08
+P00941,BasecampCo Decor 0941,Home,Decor,BasecampCo,26.43,13.23,2020-09-12
+P00942,Everyday Decor 0942,Home,Decor,Everyday,29.83,14.04,2019-11-27
+P00943,Aurora Decor 0943,Home,Decor,Aurora,28.94,18.85,2021-03-30
+P00944,Everyday Decor 0944,Home,Decor,Everyday,32.71,15.9,2021-04-07
+P00945,Everyday Decor 0945,Home,Decor,Everyday,35.06,15.38,2020-07-11
+P00946,Pure Origin Decor 0946,Home,Decor,Pure Origin,32.57,18.9,2019-09-22
+P00947,Aurora Decor 0947,Home,Decor,Aurora,29.06,14.27,2021-06-27
+P00948,Hearth & Co Decor 0948,Home,Decor,Hearth & Co,44.4,25.38,2020-06-08
+P00949,Meridian Decor 0949,Home,Decor,Meridian,45.54,23.87,2021-05-09
+P00950,Pure Origin Decor 0950,Home,Decor,Pure Origin,41.28,16.74,2020-06-10
+P00951,BasecampCo Decor 0951,Home,Decor,BasecampCo,38.67,19.83,2020-11-28
+P00952,Everyday Decor 0952,Home,Decor,Everyday,37.42,22.57,2019-08-26
+P00953,BasecampCo Decor 0953,Home,Decor,BasecampCo,50.86,31.3,2019-10-29
+P00954,Aurora Decor 0954,Home,Decor,Aurora,28.86,14.57,2020-10-29
+P00955,Pure Origin Decor 0955,Home,Decor,Pure Origin,24.23,13.87,2021-05-21
+P00956,BasecampCo Decor 0956,Home,Decor,BasecampCo,31.88,17.15,2019-08-10
+P00957,Meridian Decor 0957,Home,Decor,Meridian,33.07,14.51,2021-01-15
+P00958,Hearth & Co Decor 0958,Home,Decor,Hearth & Co,30.74,19.45,2020-08-19
+P00959,Meridian Decor 0959,Home,Decor,Meridian,31.18,20.16,2021-06-20
+P00960,Meridian Decor 0960,Home,Decor,Meridian,31.41,15.7,2020-06-13
+P00961,Pure Origin Yoga Mats 0961,Fitness,Yoga Mats,Pure Origin,34.05,18.73,2021-10-06
+P00962,Everyday Yoga Mats 0962,Fitness,Yoga Mats,Everyday,26.3,14.57,2019-12-22
+P00963,Meridian Yoga Mats 0963,Fitness,Yoga Mats,Meridian,24.25,12.77,2021-10-26
+P00964,BasecampCo Yoga Mats 0964,Fitness,Yoga Mats,BasecampCo,30.85,15.57,2020-10-09
+P00965,Meridian Yoga Mats 0965,Fitness,Yoga Mats,Meridian,35.93,13.93,2019-12-12
+P00966,Aurora Yoga Mats 0966,Fitness,Yoga Mats,Aurora,30.17,16.01,2021-03-16
+P00967,Pure Origin Yoga Mats 0967,Fitness,Yoga Mats,Pure Origin,22.81,14.47,2021-04-10
+P00968,BasecampCo Yoga Mats 0968,Fitness,Yoga Mats,BasecampCo,31.41,14.18,2021-07-19
+P00969,Pure Origin Yoga Mats 0969,Fitness,Yoga Mats,Pure Origin,27.45,12.98,2019-10-14
+P00970,BasecampCo Yoga Mats 0970,Fitness,Yoga Mats,BasecampCo,35.84,20.13,2021-05-16
+P00971,Aurora Yoga Mats 0971,Fitness,Yoga Mats,Aurora,28.18,17.42,2020-05-06
+P00972,Meridian Yoga Mats 0972,Fitness,Yoga Mats,Meridian,31.52,16.94,2019-07-29
+P00973,Hearth & Co Yoga Mats 0973,Fitness,Yoga Mats,Hearth & Co,40.43,21.97,2020-02-19
+P00974,Aurora Yoga Mats 0974,Fitness,Yoga Mats,Aurora,33.06,19.82,2020-02-04
+P00975,Aurora Yoga Mats 0975,Fitness,Yoga Mats,Aurora,31.32,19.46,2019-12-06
+P00976,Hearth & Co Yoga Mats 0976,Fitness,Yoga Mats,Hearth & Co,29.89,17.25,2020-07-03
+P00977,Pure Origin Yoga Mats 0977,Fitness,Yoga Mats,Pure Origin,26.04,16.07,2019-10-03
+P00978,Meridian Yoga Mats 0978,Fitness,Yoga Mats,Meridian,36.94,18.89,2019-08-25
+P00979,Hearth & Co Yoga Mats 0979,Fitness,Yoga Mats,Hearth & Co,22.41,13.43,2020-12-12
+P00980,BasecampCo Yoga Mats 0980,Fitness,Yoga Mats,BasecampCo,27.19,10.47,2019-09-05
+P00981,Hearth & Co Yoga Mats 0981,Fitness,Yoga Mats,Hearth & Co,24.74,11.04,2019-07-17
+P00982,Everyday Yoga Mats 0982,Fitness,Yoga Mats,Everyday,36.24,15.86,2019-11-24
+P00983,Everyday Yoga Mats 0983,Fitness,Yoga Mats,Everyday,57.39,25.22,2019-09-12
+P00984,Everyday Yoga Mats 0984,Fitness,Yoga Mats,Everyday,23.27,14.65,2020-01-06
+P00985,BasecampCo Yoga Mats 0985,Fitness,Yoga Mats,BasecampCo,38.27,15.06,2021-06-21
+P00986,Pure Origin Yoga Mats 0986,Fitness,Yoga Mats,Pure Origin,31.77,19.31,2020-08-23
+P00987,BasecampCo Yoga Mats 0987,Fitness,Yoga Mats,BasecampCo,54.3,34.12,2021-11-08
+P00988,Aurora Yoga Mats 0988,Fitness,Yoga Mats,Aurora,17.03,7.39,2021-07-26
+P00989,Meridian Yoga Mats 0989,Fitness,Yoga Mats,Meridian,25.67,16.03,2020-12-25
+P00990,Hearth & Co Yoga Mats 0990,Fitness,Yoga Mats,Hearth & Co,37.55,23.9,2019-08-01
+P00991,Aurora Yoga Mats 0991,Fitness,Yoga Mats,Aurora,32.61,20.99,2021-04-12
+P00992,Pure Origin Yoga Mats 0992,Fitness,Yoga Mats,Pure Origin,36.3,14.87,2021-08-05
+P00993,Everyday Yoga Mats 0993,Fitness,Yoga Mats,Everyday,20.47,9.57,2020-09-09
+P00994,Meridian Yoga Mats 0994,Fitness,Yoga Mats,Meridian,30.1,11.55,2020-12-30
+P00995,Pure Origin Yoga Mats 0995,Fitness,Yoga Mats,Pure Origin,27.51,10.74,2020-06-07
+P00996,BasecampCo Yoga Mats 0996,Fitness,Yoga Mats,BasecampCo,56.29,27.13,2020-08-18
+P00997,Pure Origin Yoga Mats 0997,Fitness,Yoga Mats,Pure Origin,35.97,14.83,2020-04-30
+P00998,Meridian Yoga Mats 0998,Fitness,Yoga Mats,Meridian,36.31,16.22,2020-01-04
+P00999,Pure Origin Yoga Mats 0999,Fitness,Yoga Mats,Pure Origin,30.51,18.96,2020-10-11
+P01000,Everyday Yoga Mats 1000,Fitness,Yoga Mats,Everyday,47.87,24.36,2021-03-18
+P01001,Pure Origin Yoga Mats 1001,Fitness,Yoga Mats,Pure Origin,33.77,18.33,2019-12-21
+P01002,Aurora Yoga Mats 1002,Fitness,Yoga Mats,Aurora,36.01,21.76,2021-10-25
+P01003,Everyday Yoga Mats 1003,Fitness,Yoga Mats,Everyday,25.55,11.46,2019-09-10
+P01004,Aurora Yoga Mats 1004,Fitness,Yoga Mats,Aurora,42.01,27.12,2021-01-18
+P01005,Meridian Yoga Mats 1005,Fitness,Yoga Mats,Meridian,41.48,20.25,2020-01-03
+P01006,Pure Origin Yoga Mats 1006,Fitness,Yoga Mats,Pure Origin,24.6,12.15,2020-10-15
+P01007,BasecampCo Yoga Mats 1007,Fitness,Yoga Mats,BasecampCo,26.39,11.4,2020-05-20
+P01008,Pure Origin Yoga Mats 1008,Fitness,Yoga Mats,Pure Origin,35.58,14.88,2021-03-23
+P01009,Aurora Yoga Mats 1009,Fitness,Yoga Mats,Aurora,30.74,16.71,2021-12-01
+P01010,Hearth & Co Yoga Mats 1010,Fitness,Yoga Mats,Hearth & Co,25.46,13.45,2020-12-05
+P01011,Meridian Yoga Mats 1011,Fitness,Yoga Mats,Meridian,33.55,14.47,2020-08-01
+P01012,Everyday Yoga Mats 1012,Fitness,Yoga Mats,Everyday,38.51,16.28,2021-09-13
+P01013,Aurora Yoga Mats 1013,Fitness,Yoga Mats,Aurora,32.09,15.4,2019-08-20
+P01014,Hearth & Co Yoga Mats 1014,Fitness,Yoga Mats,Hearth & Co,28.65,16.81,2021-11-02
+P01015,Aurora Yoga Mats 1015,Fitness,Yoga Mats,Aurora,35.61,20.16,2021-07-06
+P01016,Hearth & Co Yoga Mats 1016,Fitness,Yoga Mats,Hearth & Co,30.46,17.7,2021-08-30
+P01017,Meridian Yoga Mats 1017,Fitness,Yoga Mats,Meridian,29.74,14.34,2021-08-10
+P01018,Meridian Yoga Mats 1018,Fitness,Yoga Mats,Meridian,35.9,14.74,2019-09-30
+P01019,Hearth & Co Yoga Mats 1019,Fitness,Yoga Mats,Hearth & Co,46.16,21.83,2020-07-23
+P01020,Pure Origin Yoga Mats 1020,Fitness,Yoga Mats,Pure Origin,45.52,22.85,2021-03-17
+P01021,BasecampCo Water Bottles 1021,Fitness,Water Bottles,BasecampCo,23.5,12.89,2020-06-04
+P01022,Aurora Water Bottles 1022,Fitness,Water Bottles,Aurora,20.74,10.41,2021-03-16
+P01023,Everyday Water Bottles 1023,Fitness,Water Bottles,Everyday,22.56,9.04,2021-11-10
+P01024,Meridian Water Bottles 1024,Fitness,Water Bottles,Meridian,24.04,14.02,2021-03-29
+P01025,Hearth & Co Water Bottles 1025,Fitness,Water Bottles,Hearth & Co,26.6,16.4,2020-01-02
+P01026,Meridian Water Bottles 1026,Fitness,Water Bottles,Meridian,21.23,8.15,2021-01-08
+P01027,Everyday Water Bottles 1027,Fitness,Water Bottles,Everyday,22.15,8.42,2020-09-02
+P01028,Aurora Water Bottles 1028,Fitness,Water Bottles,Aurora,24.3,10.32,2020-06-16
+P01029,Everyday Water Bottles 1029,Fitness,Water Bottles,Everyday,17.28,11.32,2021-03-30
+P01030,Meridian Water Bottles 1030,Fitness,Water Bottles,Meridian,22.11,9.4,2020-06-10
+P01031,BasecampCo Water Bottles 1031,Fitness,Water Bottles,BasecampCo,23.96,12.55,2019-08-06
+P01032,Pure Origin Water Bottles 1032,Fitness,Water Bottles,Pure Origin,27.2,17.67,2020-03-03
+P01033,Hearth & Co Water Bottles 1033,Fitness,Water Bottles,Hearth & Co,23.89,14.93,2019-10-04
+P01034,Aurora Water Bottles 1034,Fitness,Water Bottles,Aurora,19.14,11.52,2020-10-08
+P01035,Pure Origin Water Bottles 1035,Fitness,Water Bottles,Pure Origin,16.19,6.56,2021-05-20
+P01036,Everyday Water Bottles 1036,Fitness,Water Bottles,Everyday,17.94,11.76,2021-03-31
+P01037,BasecampCo Water Bottles 1037,Fitness,Water Bottles,BasecampCo,15.44,8.31,2020-01-04
+P01038,BasecampCo Water Bottles 1038,Fitness,Water Bottles,BasecampCo,16.34,6.92,2021-03-06
+P01039,Pure Origin Water Bottles 1039,Fitness,Water Bottles,Pure Origin,17.97,9.06,2020-11-12
+P01040,Everyday Water Bottles 1040,Fitness,Water Bottles,Everyday,18.84,8.32,2021-06-27
+P01041,Everyday Water Bottles 1041,Fitness,Water Bottles,Everyday,24.92,11.09,2020-01-26
+P01042,Aurora Water Bottles 1042,Fitness,Water Bottles,Aurora,20.35,12.63,2021-08-09
+P01043,Everyday Water Bottles 1043,Fitness,Water Bottles,Everyday,20.7,8.41,2019-08-27
+P01044,Hearth & Co Water Bottles 1044,Fitness,Water Bottles,Hearth & Co,22.53,9.23,2020-02-24
+P01045,Everyday Water Bottles 1045,Fitness,Water Bottles,Everyday,17.6,11.47,2020-07-14
+P01046,Aurora Water Bottles 1046,Fitness,Water Bottles,Aurora,15.57,10.18,2019-11-06
+P01047,Hearth & Co Water Bottles 1047,Fitness,Water Bottles,Hearth & Co,18.28,11.32,2021-06-24
+P01048,BasecampCo Water Bottles 1048,Fitness,Water Bottles,BasecampCo,16.52,10.36,2020-10-26
+P01049,Aurora Water Bottles 1049,Fitness,Water Bottles,Aurora,31.75,16.48,2021-05-10
+P01050,Pure Origin Water Bottles 1050,Fitness,Water Bottles,Pure Origin,31.74,17.05,2020-08-25
+P01051,BasecampCo Water Bottles 1051,Fitness,Water Bottles,BasecampCo,21.34,11.8,2020-04-17
+P01052,Hearth & Co Water Bottles 1052,Fitness,Water Bottles,Hearth & Co,23.93,12.38,2020-10-31
+P01053,Everyday Water Bottles 1053,Fitness,Water Bottles,Everyday,31.96,17.03,2021-08-29
+P01054,Everyday Water Bottles 1054,Fitness,Water Bottles,Everyday,31.63,18.78,2021-06-26
+P01055,Aurora Water Bottles 1055,Fitness,Water Bottles,Aurora,28.69,18.29,2020-02-16
+P01056,Meridian Water Bottles 1056,Fitness,Water Bottles,Meridian,26.67,16.8,2020-04-11
+P01057,BasecampCo Water Bottles 1057,Fitness,Water Bottles,BasecampCo,29.67,11.56,2020-04-03
+P01058,Aurora Water Bottles 1058,Fitness,Water Bottles,Aurora,16.72,8.24,2019-12-23
+P01059,Meridian Water Bottles 1059,Fitness,Water Bottles,Meridian,13.07,5.36,2020-02-25
+P01060,Aurora Water Bottles 1060,Fitness,Water Bottles,Aurora,17.88,11.66,2021-06-04
+P01061,BasecampCo Water Bottles 1061,Fitness,Water Bottles,BasecampCo,24.66,12.73,2019-11-08
+P01062,Hearth & Co Water Bottles 1062,Fitness,Water Bottles,Hearth & Co,17.4,9.7,2021-10-30
+P01063,Hearth & Co Water Bottles 1063,Fitness,Water Bottles,Hearth & Co,19.61,8.46,2021-10-07
+P01064,Everyday Water Bottles 1064,Fitness,Water Bottles,Everyday,21.9,11.14,2020-08-02
+P01065,BasecampCo Water Bottles 1065,Fitness,Water Bottles,BasecampCo,21.56,13.99,2019-09-14
+P01066,Everyday Water Bottles 1066,Fitness,Water Bottles,Everyday,16.65,8.48,2019-08-04
+P01067,BasecampCo Water Bottles 1067,Fitness,Water Bottles,BasecampCo,20.74,10.01,2021-10-10
+P01068,Pure Origin Water Bottles 1068,Fitness,Water Bottles,Pure Origin,27.58,13.49,2019-07-25
+P01069,Everyday Water Bottles 1069,Fitness,Water Bottles,Everyday,25.59,10.55,2021-02-13
+P01070,Aurora Water Bottles 1070,Fitness,Water Bottles,Aurora,21.89,10.75,2020-02-21
+P01071,Hearth & Co Water Bottles 1071,Fitness,Water Bottles,Hearth & Co,20.87,13.08,2021-07-11
+P01072,BasecampCo Water Bottles 1072,Fitness,Water Bottles,BasecampCo,31.68,13.62,2021-01-25
+P01073,Everyday Water Bottles 1073,Fitness,Water Bottles,Everyday,33.4,19.64,2021-08-14
+P01074,Hearth & Co Water Bottles 1074,Fitness,Water Bottles,Hearth & Co,17.05,6.77,2021-11-09
+P01075,Pure Origin Water Bottles 1075,Fitness,Water Bottles,Pure Origin,18.74,7.57,2020-03-05
+P01076,Hearth & Co Water Bottles 1076,Fitness,Water Bottles,Hearth & Co,19.29,10.73,2019-12-21
+P01077,Meridian Water Bottles 1077,Fitness,Water Bottles,Meridian,25.49,16.35,2020-07-18
+P01078,Everyday Water Bottles 1078,Fitness,Water Bottles,Everyday,21.82,11.72,2019-10-31
+P01079,Meridian Water Bottles 1079,Fitness,Water Bottles,Meridian,20.16,9.89,2020-01-30
+P01080,Meridian Water Bottles 1080,Fitness,Water Bottles,Meridian,33.08,16.62,2020-09-26
+P01081,Aurora Supplements 1081,Fitness,Supplements,Aurora,40.33,21.39,2020-01-03
+P01082,BasecampCo Supplements 1082,Fitness,Supplements,BasecampCo,29.04,14.55,2021-06-28
+P01083,Aurora Supplements 1083,Fitness,Supplements,Aurora,35.99,14.97,2021-10-02
+P01084,Aurora Supplements 1084,Fitness,Supplements,Aurora,34.76,22.29,2020-03-13
+P01085,Aurora Supplements 1085,Fitness,Supplements,Aurora,52.31,26.88,2020-07-26
+P01086,Pure Origin Supplements 1086,Fitness,Supplements,Pure Origin,22.2,8.93,2019-09-25
+P01087,BasecampCo Supplements 1087,Fitness,Supplements,BasecampCo,35.41,21.43,2020-10-29
+P01088,Everyday Supplements 1088,Fitness,Supplements,Everyday,37.58,21.79,2020-11-05
+P01089,Meridian Supplements 1089,Fitness,Supplements,Meridian,48.72,19.51,2020-04-20
+P01090,Pure Origin Supplements 1090,Fitness,Supplements,Pure Origin,35.91,14.2,2020-09-23
+P01091,Aurora Supplements 1091,Fitness,Supplements,Aurora,43.51,24.89,2020-08-26
+P01092,Aurora Supplements 1092,Fitness,Supplements,Aurora,43.79,25.85,2021-08-08
+P01093,Pure Origin Supplements 1093,Fitness,Supplements,Pure Origin,23.25,14.52,2019-08-18
+P01094,Hearth & Co Supplements 1094,Fitness,Supplements,Hearth & Co,30.94,15.68,2020-06-18
+P01095,Meridian Supplements 1095,Fitness,Supplements,Meridian,30.43,14.43,2020-01-07
+P01096,Everyday Supplements 1096,Fitness,Supplements,Everyday,36.43,21.11,2019-09-22
+P01097,Everyday Supplements 1097,Fitness,Supplements,Everyday,25.63,14.82,2020-07-04
+P01098,Meridian Supplements 1098,Fitness,Supplements,Meridian,39.18,15.97,2020-04-10
+P01099,BasecampCo Supplements 1099,Fitness,Supplements,BasecampCo,32.62,15.04,2020-05-08
+P01100,Aurora Supplements 1100,Fitness,Supplements,Aurora,37.37,19.23,2021-03-19
+P01101,Everyday Supplements 1101,Fitness,Supplements,Everyday,20.0,8.54,2021-01-31
+P01102,BasecampCo Supplements 1102,Fitness,Supplements,BasecampCo,38.31,14.94,2021-10-31
+P01103,Meridian Supplements 1103,Fitness,Supplements,Meridian,37.87,24.89,2021-08-16
+P01104,Hearth & Co Supplements 1104,Fitness,Supplements,Hearth & Co,24.71,12.36,2020-10-14
+P01105,Meridian Supplements 1105,Fitness,Supplements,Meridian,33.15,16.04,2021-07-14
+P01106,Aurora Supplements 1106,Fitness,Supplements,Aurora,40.21,16.04,2020-08-18
+P01107,Hearth & Co Supplements 1107,Fitness,Supplements,Hearth & Co,59.1,25.75,2020-05-08
+P01108,Meridian Supplements 1108,Fitness,Supplements,Meridian,29.86,18.13,2020-08-10
+P01109,Pure Origin Supplements 1109,Fitness,Supplements,Pure Origin,35.52,18.98,2019-11-18
+P01110,Everyday Supplements 1110,Fitness,Supplements,Everyday,28.37,17.61,2021-06-09
+P01111,Pure Origin Supplements 1111,Fitness,Supplements,Pure Origin,40.03,24.52,2020-01-14
+P01112,Aurora Supplements 1112,Fitness,Supplements,Aurora,24.61,14.83,2020-02-15
+P01113,Pure Origin Supplements 1113,Fitness,Supplements,Pure Origin,29.82,17.58,2020-10-10
+P01114,Meridian Supplements 1114,Fitness,Supplements,Meridian,35.84,15.63,2021-09-10
+P01115,Hearth & Co Supplements 1115,Fitness,Supplements,Hearth & Co,34.77,19.96,2020-02-18
+P01116,Hearth & Co Supplements 1116,Fitness,Supplements,Hearth & Co,31.62,13.25,2020-05-23
+P01117,Pure Origin Supplements 1117,Fitness,Supplements,Pure Origin,31.49,15.34,2019-11-24
+P01118,BasecampCo Supplements 1118,Fitness,Supplements,BasecampCo,29.26,17.76,2019-08-19
+P01119,BasecampCo Supplements 1119,Fitness,Supplements,BasecampCo,43.55,27.68,2019-07-19
+P01120,Pure Origin Supplements 1120,Fitness,Supplements,Pure Origin,34.71,21.57,2019-10-11
+P01121,Everyday Supplements 1121,Fitness,Supplements,Everyday,24.67,10.87,2021-05-20
+P01122,BasecampCo Supplements 1122,Fitness,Supplements,BasecampCo,39.06,20.61,2021-09-19
+P01123,BasecampCo Supplements 1123,Fitness,Supplements,BasecampCo,39.7,18.25,2020-10-06
+P01124,Hearth & Co Supplements 1124,Fitness,Supplements,Hearth & Co,48.45,19.86,2020-08-14
+P01125,Hearth & Co Supplements 1125,Fitness,Supplements,Hearth & Co,54.41,29.41,2021-09-21
+P01126,Aurora Supplements 1126,Fitness,Supplements,Aurora,35.32,18.49,2021-10-30
+P01127,Aurora Supplements 1127,Fitness,Supplements,Aurora,50.06,29.52,2020-03-15
+P01128,Everyday Supplements 1128,Fitness,Supplements,Everyday,38.12,15.87,2020-03-23
+P01129,Meridian Supplements 1129,Fitness,Supplements,Meridian,41.34,20.11,2019-09-20
+P01130,Hearth & Co Supplements 1130,Fitness,Supplements,Hearth & Co,31.71,13.28,2021-07-09
+P01131,Meridian Supplements 1131,Fitness,Supplements,Meridian,35.42,16.41,2021-11-07
+P01132,BasecampCo Supplements 1132,Fitness,Supplements,BasecampCo,32.6,18.96,2019-09-18
+P01133,BasecampCo Supplements 1133,Fitness,Supplements,BasecampCo,21.43,12.19,2021-07-22
+P01134,Aurora Supplements 1134,Fitness,Supplements,Aurora,32.99,12.87,2019-07-26
+P01135,Aurora Supplements 1135,Fitness,Supplements,Aurora,24.19,11.32,2019-11-27
+P01136,Aurora Supplements 1136,Fitness,Supplements,Aurora,38.16,19.48,2019-08-24
+P01137,Aurora Supplements 1137,Fitness,Supplements,Aurora,19.28,10.3,2020-04-27
+P01138,BasecampCo Supplements 1138,Fitness,Supplements,BasecampCo,36.85,23.69,2021-04-19
+P01139,Everyday Supplements 1139,Fitness,Supplements,Everyday,23.06,11.1,2020-12-10
+P01140,Everyday Supplements 1140,Fitness,Supplements,Everyday,28.29,15.57,2021-05-05
+P01141,Pure Origin Activewear 1141,Fitness,Activewear,Pure Origin,41.43,21.85,2019-09-30
+P01142,BasecampCo Activewear 1142,Fitness,Activewear,BasecampCo,48.61,27.81,2019-09-15
+P01143,Hearth & Co Activewear 1143,Fitness,Activewear,Hearth & Co,34.1,13.71,2021-05-17
+P01144,Everyday Activewear 1144,Fitness,Activewear,Everyday,43.03,23.68,2020-02-11
+P01145,Pure Origin Activewear 1145,Fitness,Activewear,Pure Origin,56.99,37.51,2020-05-23
+P01146,Everyday Activewear 1146,Fitness,Activewear,Everyday,43.03,27.77,2021-09-20
+P01147,Meridian Activewear 1147,Fitness,Activewear,Meridian,50.38,27.39,2020-12-28
+P01148,Hearth & Co Activewear 1148,Fitness,Activewear,Hearth & Co,43.73,17.25,2021-06-04
+P01149,Everyday Activewear 1149,Fitness,Activewear,Everyday,59.39,33.29,2020-07-28
+P01150,Aurora Activewear 1150,Fitness,Activewear,Aurora,54.23,25.21,2021-06-10
+P01151,Meridian Activewear 1151,Fitness,Activewear,Meridian,60.44,39.78,2020-10-14
+P01152,Meridian Activewear 1152,Fitness,Activewear,Meridian,43.44,22.82,2021-08-22
+P01153,Meridian Activewear 1153,Fitness,Activewear,Meridian,42.02,21.68,2021-01-23
+P01154,Pure Origin Activewear 1154,Fitness,Activewear,Pure Origin,21.3,13.59,2020-03-03
+P01155,Aurora Activewear 1155,Fitness,Activewear,Aurora,33.24,16.4,2019-12-12
+P01156,Meridian Activewear 1156,Fitness,Activewear,Meridian,33.8,21.71,2021-05-24
+P01157,Meridian Activewear 1157,Fitness,Activewear,Meridian,55.51,27.68,2021-06-06
+P01158,Hearth & Co Activewear 1158,Fitness,Activewear,Hearth & Co,39.4,16.76,2019-10-30
+P01159,Hearth & Co Activewear 1159,Fitness,Activewear,Hearth & Co,33.91,14.95,2020-06-14
+P01160,Pure Origin Activewear 1160,Fitness,Activewear,Pure Origin,41.2,26.34,2020-11-09
+P01161,Meridian Activewear 1161,Fitness,Activewear,Meridian,36.66,20.29,2020-03-20
+P01162,BasecampCo Activewear 1162,Fitness,Activewear,BasecampCo,33.24,15.71,2019-09-20
+P01163,Pure Origin Activewear 1163,Fitness,Activewear,Pure Origin,32.07,14.16,2020-11-27
+P01164,BasecampCo Activewear 1164,Fitness,Activewear,BasecampCo,55.93,21.83,2021-03-05
+P01165,Everyday Activewear 1165,Fitness,Activewear,Everyday,63.96,34.11,2020-02-06
+P01166,Hearth & Co Activewear 1166,Fitness,Activewear,Hearth & Co,42.64,18.05,2021-08-28
+P01167,Hearth & Co Activewear 1167,Fitness,Activewear,Hearth & Co,47.4,25.53,2021-06-03
+P01168,Hearth & Co Activewear 1168,Fitness,Activewear,Hearth & Co,54.66,33.5,2021-03-19
+P01169,BasecampCo Activewear 1169,Fitness,Activewear,BasecampCo,39.42,23.73,2021-01-30
+P01170,Hearth & Co Activewear 1170,Fitness,Activewear,Hearth & Co,47.53,26.11,2019-11-15
+P01171,Hearth & Co Activewear 1171,Fitness,Activewear,Hearth & Co,31.84,13.1,2020-05-10
+P01172,Aurora Activewear 1172,Fitness,Activewear,Aurora,26.54,12.01,2019-09-12
+P01173,Pure Origin Activewear 1173,Fitness,Activewear,Pure Origin,35.9,22.81,2019-12-09
+P01174,Everyday Activewear 1174,Fitness,Activewear,Everyday,57.62,26.17,2020-12-15
+P01175,Hearth & Co Activewear 1175,Fitness,Activewear,Hearth & Co,42.44,26.49,2021-11-05
+P01176,Aurora Activewear 1176,Fitness,Activewear,Aurora,31.69,19.56,2020-08-13
+P01177,Aurora Activewear 1177,Fitness,Activewear,Aurora,48.55,23.38,2021-09-30
+P01178,Pure Origin Activewear 1178,Fitness,Activewear,Pure Origin,59.37,23.06,2019-08-17
+P01179,Meridian Activewear 1179,Fitness,Activewear,Meridian,34.79,18.22,2021-06-29
+P01180,BasecampCo Activewear 1180,Fitness,Activewear,BasecampCo,51.04,33.51,2021-04-11
+P01181,Hearth & Co Activewear 1181,Fitness,Activewear,Hearth & Co,75.77,29.22,2019-12-05
+P01182,Pure Origin Activewear 1182,Fitness,Activewear,Pure Origin,40.27,22.66,2020-11-03
+P01183,Aurora Activewear 1183,Fitness,Activewear,Aurora,45.53,24.83,2021-11-06
+P01184,BasecampCo Activewear 1184,Fitness,Activewear,BasecampCo,36.78,16.15,2020-07-21
+P01185,Meridian Activewear 1185,Fitness,Activewear,Meridian,30.73,17.6,2020-05-29
+P01186,Pure Origin Activewear 1186,Fitness,Activewear,Pure Origin,31.32,12.69,2019-07-21
+P01187,Pure Origin Activewear 1187,Fitness,Activewear,Pure Origin,56.09,24.19,2020-07-30
+P01188,Hearth & Co Activewear 1188,Fitness,Activewear,Hearth & Co,49.92,30.13,2021-04-12
+P01189,Hearth & Co Activewear 1189,Fitness,Activewear,Hearth & Co,42.03,18.53,2020-08-05
+P01190,Everyday Activewear 1190,Fitness,Activewear,Everyday,73.02,28.26,2021-09-26
+P01191,Meridian Activewear 1191,Fitness,Activewear,Meridian,40.67,20.09,2020-02-07
+P01192,Pure Origin Activewear 1192,Fitness,Activewear,Pure Origin,46.02,28.28,2020-08-10
+P01193,Everyday Activewear 1193,Fitness,Activewear,Everyday,54.19,34.73,2020-07-11
+P01194,Everyday Activewear 1194,Fitness,Activewear,Everyday,37.92,24.61,2021-06-04
+P01195,Everyday Activewear 1195,Fitness,Activewear,Everyday,34.64,16.37,2021-07-31
+P01196,Meridian Activewear 1196,Fitness,Activewear,Meridian,39.11,16.32,2021-02-08
+P01197,Meridian Activewear 1197,Fitness,Activewear,Meridian,33.9,16.19,2019-09-14
+P01198,Pure Origin Activewear 1198,Fitness,Activewear,Pure Origin,46.12,19.4,2021-07-03
+P01199,Aurora Activewear 1199,Fitness,Activewear,Aurora,47.14,18.52,2020-04-09
+P01200,Pure Origin Activewear 1200,Fitness,Activewear,Pure Origin,38.31,15.73,2019-08-02
